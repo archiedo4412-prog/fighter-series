@@ -18,9 +18,11 @@
    "posts": {
     "1": {
      "video_id": "9maNQPtDdQ8",
-     "url": "https://www.youtube.com/watch?v=9maNQPtDdQ8"
+     "url": "https://www.youtube.com/watch?v=9maNQPtDdQ8",
+     "privacy": "private (taken down at owner request)"
     }
-   }
+   },
+   "enabled": false
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",

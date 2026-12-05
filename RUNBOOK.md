@@ -45,6 +45,11 @@ Record the new `media_id` and `video_id` in `state.json` under `posts[N]`. Then 
 Reply to the winning comment on each platform, for example:
 "Your pick won! Check out Day N to see it 🔥"
 
+## YouTube is off for this series
+
+`platforms.youtube.enabled` is false: the owner took down the YouTube copy because it duplicated Instagram. Do not upload fighter-series videos to YouTube.
+Each day, still pick the YouTube fighter's upgrade with `series.py spec youtube <key>`, choosing the key at random (the "robots pick"), but don't render or post it. It is the rival for the Day 10 fight, which posts on Instagram only.
+
 ## When to post
 
 Post a new day only when today's date (UK time) is on or after `next_post_date` in `state.json`. After posting, set `next_post_date` to tomorrow.
