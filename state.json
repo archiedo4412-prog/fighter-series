@@ -5,16 +5,23 @@
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
  "platforms": {
   "instagram": {
-   "fighter": {},
+   "fighter": {
+    "base": "robot"
+   },
    "posts": {
     "1": {
      "media_id": "18136460584706412",
      "url": "https://www.instagram.com/reel/DgjQ7QBMNSX/"
     }
+   },
+   "picks": {
+    "1": "A"
    }
   },
   "youtube": {
-   "fighter": {},
+   "fighter": {
+    "base": "wizard"
+   },
    "posts": {
     "1": {
      "video_id": "9maNQPtDdQ8",
@@ -22,7 +29,10 @@
      "privacy": "private (taken down at owner request)"
     }
    },
-   "enabled": false
+   "enabled": false,
+   "picks": {
+    "1": "D"
+   }
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
