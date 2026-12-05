@@ -1,7 +1,7 @@
 {
  "day": 2,
  "voice": "am_michael",
- "post_time": "17:47 Europe/London",
+ "post_time": "00:05 America/Los_Angeles (right after YouTube's upload limit resets; 7:05pm in Sydney)",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
  "platforms": {
   "instagram": {
@@ -46,5 +46,6 @@
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
- "next_post_date": "2026-12-06"
+ "next_post_date": "2026-12-07",
+ "date_zone": "Australia/Sydney"
 }

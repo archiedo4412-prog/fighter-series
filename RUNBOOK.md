@@ -53,8 +53,9 @@ YouTube's upload limit is shared with the Myth or Fact and UNIT 7 uploads. If th
 
 ## When to post
 
-Post a new day only when today's date (UK time) is on or after `next_post_date` in `state.json`. After posting, set `next_post_date` to tomorrow.
-If `platforms.youtube.pending` lists a video, upload it to YouTube first (it is a day that YouTube missed) and move it into `posts`.
+The run fires at 00:05 Pacific, right after YouTube's daily upload limit resets (7:05pm Sydney time, where the owner lives).
+1. First, if `platforms.youtube.pending` lists a video, upload it to YouTube (a day YouTube missed) and move it into `posts`. Do this even if no new day is due.
+2. Post a new day only when today's date in `date_zone` (Australia/Sydney) is on or after `next_post_date`. After posting, set `next_post_date` to tomorrow's Sydney date.
 
 ## Stop rules
 
