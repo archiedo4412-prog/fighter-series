@@ -1,0 +1,22 @@
+[
+ {"ep": 1, "claims": [
+  {"claim": "Goldfish have a three-second memory.", "answer": "myth", "why": "Goldfish can remember things for months. Scientists have trained them to respond to sounds and push levers."},
+  {"claim": "Lightning never strikes the same place twice.", "answer": "myth", "why": "The Empire State Building gets hit around twenty times a year."},
+  {"claim": "An octopus has three hearts.", "answer": "fact", "why": "Two hearts pump blood to the gills, and the third pumps it around the body."}]},
+ {"ep": 2, "claims": [
+  {"claim": "Bats are blind.", "answer": "myth", "why": "Every bat can see. Many also use echolocation to hunt in the dark."},
+  {"claim": "Bananas are berries, but strawberries aren't.", "answer": "fact", "why": "To a botanist, a banana is a berry. A strawberry is not."},
+  {"claim": "You can see the Great Wall of China from space with your bare eyes.", "answer": "myth", "why": "It's far too narrow. Astronauts in orbit say they can't pick it out."}]},
+ {"ep": 3, "claims": [
+  {"claim": "We only use ten percent of our brains.", "answer": "myth", "why": "Brain scans show we use almost all of it, just not all at once."},
+  {"claim": "A day on Venus is longer than its year.", "answer": "fact", "why": "Venus takes 243 Earth days to spin once, but only 225 to orbit the Sun."},
+  {"claim": "Sharks have been around longer than trees.", "answer": "fact", "why": "Sharks appeared over 400 million years ago, before the first trees."}]},
+ {"ep": 4, "claims": [
+  {"claim": "Bulls get angry when they see red.", "answer": "myth", "why": "Bulls can't see red well. They charge at the cape because it moves."},
+  {"claim": "Cracking your knuckles causes arthritis.", "answer": "myth", "why": "Studies have found no link. The pop is just gas bubbles in the joint."},
+  {"claim": "Wombats poop cubes.", "answer": "fact", "why": "Their gut shapes it into cubes, so it doesn't roll away."}]},
+ {"ep": 5, "claims": [
+  {"claim": "Mount Everest is the tallest mountain from base to peak.", "answer": "myth", "why": "Mauna Kea in Hawaii is taller from its base on the sea floor. Everest is just the highest above sea level."},
+  {"claim": "Honey can stay edible for thousands of years.", "answer": "fact", "why": "Sealed honey barely spoils. Pots thousands of years old have been found in ancient Egyptian tombs."},
+  {"claim": "Humans have only five senses.", "answer": "myth", "why": "We also sense balance, temperature, pain and where our body is in space."}]}
+]

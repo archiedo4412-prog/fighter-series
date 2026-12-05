@@ -6,3 +6,7 @@ A 10-day interactive series for Instagram Reels and YouTube Shorts. Each day the
 - `series.py`: counts votes, tracks both fighters in `state.json`, and writes each day's script and caption.
 - `RUNBOOK.md`: the steps the daily scheduled task follows.
 - `videos/`: rendered videos. Instagram and YouTube fetch them from this public repository.
+
+## Myth or Fact?
+
+A second series in `myth-or-fact/`: a daily facts quiz hosted by the robot. See `myth-or-fact/README.md`.
