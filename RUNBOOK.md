@@ -30,8 +30,8 @@ If YouTube has no post for that day yet, the YouTube fighter copies Instagram's 
 
 ## 3. Publish the file (Poster)
 
-Commit `videos/` and push. GitHub Pages serves it at `<video_base_url>/day<N>-<platform>.mp4`.
-Wait until that URL answers 200 before posting.
+Commit `videos/` and push. The public link is `<video_base_url>/day<N>-<platform>.mp4` (raw GitHub).
+Check that it answers 200 before posting. If Instagram rejects that link, retry once with `<video_base_url_alt>` (jsDelivr, served as video/mp4).
 
 ## 4. Post (Poster)
 
@@ -44,6 +44,11 @@ Record the new `media_id` and `video_id` in `state.json` under `posts[N]`. Then 
 
 Reply to the winning comment on each platform, for example:
 "Your pick won! Check out Day N to see it 🔥"
+
+## When to post
+
+Post a new day only when today's date (UK time) is on or after `next_post_date` in `state.json`. After posting, set `next_post_date` to tomorrow.
+If `platforms.youtube.pending` lists a video, upload it to YouTube first (it is a day that YouTube missed) and move it into `posts`.
 
 ## Stop rules
 
