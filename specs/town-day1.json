@@ -1,0 +1,56 @@
+{
+ "day": 1,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {},
+ "reveal": {
+  "slot": null,
+  "label": ""
+ },
+ "next_slot": "shop",
+ "options": [
+  {
+   "key": "A",
+   "label": "Pizza place",
+   "color": "#e63946"
+  },
+  {
+   "key": "B",
+   "label": "Burger diner",
+   "color": "#ff9b47"
+  },
+  {
+   "key": "C",
+   "label": "Ice cream shop",
+   "color": "#ff8fc8"
+  },
+  {
+   "key": "D",
+   "label": "Toy store",
+   "color": "#8f7bff"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day one of ten. You build this town."
+  },
+  {
+   "text": "Right now, it's empty. Just a mayor and some trees."
+  },
+  {
+   "text": "Every day, the top comment decides what we build next.",
+   "pause": 0.4
+  },
+  {
+   "text": "First, the town needs a shop.",
+   "options": true
+  },
+  {
+   "text": "A, Pizza place. B, Burger diner. C, Ice cream shop. D, Toy store.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day two drops tomorrow."
+  }
+ ]
+}
