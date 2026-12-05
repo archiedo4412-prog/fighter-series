@@ -45,10 +45,11 @@ Record the new `media_id` and `video_id` in `state.json` under `posts[N]`. Then 
 Reply to the winning comment on each platform, for example:
 "Your pick won! Check out Day N to see it 🔥"
 
-## YouTube is off for this series
+## YouTube has its own fighter
 
-`platforms.youtube.enabled` is false: the owner took down the YouTube copy because it duplicated Instagram. Do not upload fighter-series videos to YouTube.
-Each day, still pick the YouTube fighter's upgrade with `series.py spec youtube <key>`, choosing the key at random (the "robots pick"), but don't render or post it. It is the rival for the Day 10 fight, which posts on Instagram only.
+The owner turned YouTube back on (5 Dec 2026). YouTube builds a DIFFERENT fighter from its own comments (Day 1: Wizard, while Instagram picked Robot), so the two videos are never the same.
+Each day count YouTube's votes on its latest public video, render `day<N>-youtube.mp4` and upload it (step 4). The Day 1 YouTube video stays private.
+YouTube's upload limit is shared with the Myth or Fact and UNIT 7 uploads. If the limit is used up, put the day under `platforms.youtube.pending` and upload it on the next run.
 
 ## When to post
 

@@ -1,5 +1,5 @@
 {
- "day": 1,
+ "day": 2,
  "voice": "am_michael",
  "post_time": "17:47 Europe/London",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
@@ -12,6 +12,9 @@
     "1": {
      "media_id": "18136460584706412",
      "url": "https://www.instagram.com/reel/DgjQ7QBMNSX/"
+    },
+    "2": {
+     "media_id": "18039244862887264"
     }
    },
    "picks": {
@@ -29,10 +32,17 @@
      "privacy": "private (taken down at owner request)"
     }
    },
-   "enabled": false,
+   "enabled": true,
    "picks": {
     "1": "D"
-   }
+   },
+   "pending": {
+    "2": {
+     "video": "videos/day2-youtube.mp4",
+     "title": "Day 2/10: YOU build this fighter #Shorts"
+    }
+   },
+   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
