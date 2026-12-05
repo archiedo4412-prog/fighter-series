@@ -1,0 +1,23 @@
+{
+  "day": 2,
+  "platform": "Instagram",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "fighter": {"base": "ninja"},
+  "reveal": {"slot": "base", "label": "The Ninja"},
+  "options": [
+    {"key": "A", "label": "Fire sword", "element": "fire"},
+    {"key": "B", "label": "Lightning claws", "element": "lightning"},
+    {"key": "C", "label": "Ice hammer", "element": "ice"},
+    {"key": "D", "label": "Shadow bow", "element": "shadow"}
+  ],
+  "segments": [
+    {"text": "Day two of ten."},
+    {"text": "You voted, and your fighter is...", "pause": 0.7},
+    {"text": "the Ninja!", "reveal": true, "pause": 0.4},
+    {"text": "But a ninja with no weapon won't beat YouTube's fighter."},
+    {"text": "So you choose its weapon.", "options": true},
+    {"text": "A, fire sword. B, lightning claws. C, ice hammer. D, shadow bow.", "optlist": true},
+    {"text": "Comment A, B, C or D. The most liked comment wins, and day three drops tomorrow."}
+  ]
+}

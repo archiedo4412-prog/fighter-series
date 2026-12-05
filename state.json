@@ -1,0 +1,25 @@
+{
+ "day": 1,
+ "voice": "am_michael",
+ "post_time": "17:47 Europe/London",
+ "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
+ "platforms": {
+  "instagram": {
+   "fighter": {},
+   "posts": {
+    "1": {
+     "media_id": "18136460584706412",
+     "url": "https://www.instagram.com/reel/DgjQ7QBMNSX/"
+    }
+   }
+  },
+  "youtube": {
+   "fighter": {},
+   "posts": {},
+   "pending": {
+    "1": "videos/day1-youtube.mp4"
+   }
+  }
+ },
+ "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos"
+}

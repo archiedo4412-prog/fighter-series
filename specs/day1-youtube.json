@@ -1,0 +1,23 @@
+{
+  "day": 1,
+  "platform": "YouTube",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "mystery": true,
+  "fighter": {"base": "robot"},
+  "reveal": {"slot": "base", "label": "?"},
+  "options": [
+    {"key": "A", "label": "Robot", "element": "plasma"},
+    {"key": "B", "label": "Beast", "element": "poison"},
+    {"key": "C", "label": "Ninja", "element": "shadow"},
+    {"key": "D", "label": "Wizard", "element": "lightning"}
+  ],
+  "segments": [
+    {"text": "Day one of ten. You build this fighter."},
+    {"text": "Every day, the top comment decides its next upgrade."},
+    {"text": "And on day ten, it fights Instagram's fighter.", "pause": 0.4},
+    {"text": "First, choose your fighter.", "options": true},
+    {"text": "A, Robot. B, Beast. C, Ninja. D, Wizard.", "optlist": true},
+    {"text": "Comment A, B, C or D. The most liked comment wins, and day two drops tomorrow."}
+  ]
+}

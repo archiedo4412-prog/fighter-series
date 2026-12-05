@@ -1,0 +1,4 @@
+assets/voice/
+out/
+__pycache__/
+comments-*.json

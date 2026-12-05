@@ -1,0 +1,52 @@
+# Daily run: "YOU build this fighter"
+
+Each day the robot team does one cycle. The scheduled task follows these steps in order.
+
+## Setup (each fresh session)
+
+```bash
+pip install -q kokoro-onnx soundfile
+mkdir -p assets/voice
+curl -sSL -o assets/voice/kokoro-v1.0.int8.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx
+curl -sSL -o assets/voice/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+```
+
+## 1. Count yesterday's votes (Comment replier)
+
+`state.json` → `day` is the last day posted. For each platform with a post for that day:
+
+- Instagram: Windsor.ai `get_data`, connector `instagram`, fields `comment_id, comment_text, comment_like_count, comment_timestamp, media_id`, `date_preset: last_7dT`, filter `media_id eq <posts[day].media_id>`.
+- YouTube: Windsor.ai `get_data`, connector `youtube`, fields `comment_id, comment_video_id, comment_text, comment_like_count`, `date_preset: last_7dT`, filter `comment_video_id eq <posts[day].video_id>`.
+
+Save the rows to `comments-<platform>.json`, then run `python3 series.py tally comments-<platform>.json`.
+The winner is the most-liked valid vote. If there are no votes, the robots pick.
+If YouTube has no post for that day yet, the YouTube fighter copies Instagram's pick.
+
+## 2. Write and render (Script writer, Voicer, Brand Brain)
+
+- Days 2–9: `python3 series.py spec <platform> <winner key> specs/day<N>-<platform>.json`, then
+  `python3 render.py specs/day<N>-<platform>.json videos/day<N>-<platform>.mp4`.
+- Day 10: `python3 series.py fight specs/day10.json`, then `python3 render.py specs/day10.json videos/day10.mp4`. The same video goes to both platforms.
+
+## 3. Publish the file (Poster)
+
+Commit `videos/` and push. GitHub Pages serves it at `<video_base_url>/day<N>-<platform>.mp4`.
+Wait until that URL answers 200 before posting.
+
+## 4. Post (Poster)
+
+- Instagram: `execute_action create_video_post` with `video_url` and the caption from `python3 series.py caption instagram`. `share_to_feed: true`.
+- YouTube: `execute_action upload_video`, `privacy_status: public`, `made_for_kids: false`, title `Day N/10: YOU build this fighter #Shorts`, and the description from `python3 series.py caption youtube`.
+
+Record the new `media_id` and `video_id` in `state.json` under `posts[N]`. Then set `day = N`, commit and push.
+
+## 5. Reply (Comment replier)
+
+Reply to the winning comment on each platform, for example:
+"Your pick won! Check out Day N to see it 🔥"
+
+## Stop rules
+
+- Stop after Day 10 is posted.
+- If posting fails, don't retry blindly. Read the error, fix it once, and tell the owner if it still fails.
+- Never delete posts or comments.
