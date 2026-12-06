@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Housedoctor | Handyman &amp; Fence Repair | Melbourne&#x27;s eastern &amp; south-eastern suburbs</title>
+<meta name="description" content="Housedoctor is John and his son Sam. John has been renovating houses for over 35 years. Sam specialises in landscaping, painting and many fence repairs, and they now work mostly for their own loyal customers in Melbourne&#x27;s east.">
+<meta name="theme-color" content="#f4efe6">
+<meta property="og:title" content="Housedoctor | Handyman &amp; fence repair, father-and-son">
+<meta property="og:description" content="Housedoctor is John and his son Sam. John has been renovating houses for over 35 years. Sam specialises in landscaping, painting and many fence repairs, and they now work mostly for their own loyal customers in Melbourne&#x27;s east.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235d7b4f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Housedoctor", "description": "Housedoctor is John and his son Sam. John has been renovating houses for over 35 years. Sam specialises in landscaping, painting and many fence repairs, and they now work mostly for their own loyal customers in Melbourne's east.", "areaServed": ["Malvern", "Malvern East", "Armadale", "Camberwell", "Glen Iris", "Ashburton", "Mount Waverley", "Surrounding suburbs"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": 5.0, "reviewCount": 91}, "telephone": "0409 334 288"}</script>
+<style>
+:root{--bg:#f4efe6;--surface:#fffaf2;--ink:#2b2118;--muted:#77695a;--accent:#5d7b4f;--accent2:#b8743a;--on-accent:#ffffff;
+--font-display:"Fraunces";--font-body:"Inter";--display-weight:700;--glow-op:.22;color-scheme:light}
+/* Shared design system. Per-site colours/fonts arrive as CSS variables. */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body),system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+::selection{background:var(--accent);color:var(--on-accent)}
+.ic{width:1.25em;height:1.25em;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--font-display),serif;line-height:1.05;margin:0;letter-spacing:-.02em;font-weight:var(--display-weight)}
+h2{font-size:clamp(2.1rem,5vw,3.6rem)}
+h3{font-size:1.3rem;letter-spacing:-.01em}
+em{font-style:normal;color:var(--accent)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6em;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:1.1rem}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor;border-radius:2px}
+.muted{color:var(--muted)}
+section{position:relative;padding:clamp(80px,11vw,140px) 0}
+
+/* ---------- preloader ---------- */
+.loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:clip-path 1s cubic-bezier(.77,0,.18,1);clip-path:inset(0 0 0 0)}
+.loader.done{clip-path:inset(0 0 100% 0)}
+.loader .mono{font-family:var(--font-display);font-size:clamp(3rem,10vw,6rem);font-weight:800;color:var(--accent);letter-spacing:-.04em;overflow:hidden}
+.loader .mono span{display:inline-block;transform:translateY(110%);animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
+.loader .bar{width:160px;height:2px;background:color-mix(in srgb,var(--ink) 15%,transparent);margin:18px auto 0;overflow:hidden;border-radius:2px}
+.loader .bar i{display:block;height:100%;width:100%;background:var(--accent);transform:translateX(-100%);animation:load 1s .2s ease forwards}
+@keyframes up{to{transform:none}}
+@keyframes load{to{transform:none}}
+
+/* ---------- progress + header ---------- */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:60}
+header.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s,padding .4s;padding:22px 0}
+header.nav.scrolled{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 10%,transparent);padding:12px 0}
+.nav .wrap{display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--font-display);font-weight:700;font-size:1.08rem;letter-spacing:-.01em;margin-right:auto}
+.brand .badge{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:var(--on-accent);font-size:.78rem;font-weight:800;letter-spacing:.02em;position:relative;overflow:hidden}
+.brand .badge::after{content:"";position:absolute;inset:-50%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(255,255,255,.55) 80%,transparent 90%);animation:spin 4s linear infinite}
+.brand .badge b{position:relative;z-index:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:.93rem}
+.nav ul a{position:relative;color:var(--muted);transition:color .25s}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .35s}
+.nav ul a:hover{color:var(--ink)}
+.nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+.menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer}
+
+/* ---------- buttons ---------- */
+.btn{--pad:15px 24px;display:inline-flex;align-items:center;gap:10px;padding:var(--pad);border-radius:999px;font-weight:600;font-size:.98rem;border:0;cursor:pointer;position:relative;overflow:hidden;transition:transform .25s,box-shadow .3s;will-change:transform;white-space:nowrap}
+.btn-primary{background:var(--accent);color:var(--on-accent);box-shadow:0 10px 30px -10px color-mix(in srgb,var(--accent) 70%,transparent)}
+.btn-primary::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn-primary:hover::before{transform:translateX(120%)}
+.btn-primary:hover{box-shadow:0 16px 40px -12px color-mix(in srgb,var(--accent) 85%,transparent)}
+.btn-ghost{background:color-mix(in srgb,var(--ink) 6%,transparent);color:var(--ink);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 16%,transparent)}
+.btn-ghost:hover{background:color-mix(in srgb,var(--ink) 11%,transparent)}
+.btn .ic{transition:transform .3s}
+.btn:hover .ic.go{transform:translateX(4px)}
+.btn-sm{--pad:10px 18px;font-size:.9rem}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .glow{position:absolute;z-index:-2;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:var(--glow-op);pointer-events:none}
+.hero .glow.g1{background:var(--accent);top:-25vmax;right:-15vmax;animation:float 16s ease-in-out infinite}
+.hero .glow.g2{background:var(--accent2);bottom:-30vmax;left:-20vmax;animation:float 20s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate(4vmax,3vmax) scale(1.08)}}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,7.2vw,6.1rem);margin:0 0 26px}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.hero h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.ready .hero h1 .w>span{transform:none}
+.hero p.lead{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--muted);max-width:40ch;margin:0 0 34px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .meta{display:flex;align-items:center;gap:14px;margin-top:38px;font-size:.92rem;color:var(--muted)}
+.stars{display:inline-flex;gap:2px;color:#ffb400}
+.stars .ic{width:18px;height:18px;fill:currentColor;stroke:none}
+.chip-cat{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 8px;border-radius:999px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--ink);font-size:.85rem;margin-bottom:26px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 30%,transparent)}
+.chip-cat .dot{width:22px;height:22px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:var(--on-accent)}
+.chip-cat .dot .ic{width:13px;height:13px}
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .9s .5s,transform .9s .5s cubic-bezier(.2,.8,.2,1)}
+.ready .fade-up{opacity:1;transform:none}
+.ready .fade-up.d2{transition-delay:.7s}.ready .fade-up.d3{transition-delay:.85s}.ready .fade-up.d4{transition-delay:1s}
+
+.hero-card{position:relative;aspect-ratio:1/1.08;border-radius:32px;background:linear-gradient(160deg,color-mix(in srgb,var(--surface) 92%,var(--accent)) ,var(--surface));box-shadow:0 40px 80px -30px rgba(0,0,0,.45),inset 0 0 0 1px color-mix(in srgb,var(--ink) 9%,transparent);display:grid;place-items:center;transform-style:preserve-3d;transition:transform .2s ease-out}
+.hero-card .rings{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;border-radius:inherit}
+.hero-card .rings i{position:absolute;border-radius:50%;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);animation:pulse 4.5s ease-out infinite;opacity:0}
+.hero-card .rings i:nth-child(1){width:40%;aspect-ratio:1}
+.hero-card .rings i:nth-child(2){width:40%;aspect-ratio:1;animation-delay:1.5s}
+.hero-card .rings i:nth-child(3){width:40%;aspect-ratio:1;animation-delay:3s}
+@keyframes pulse{0%{transform:scale(.8);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+.hero-card .big{width:44%;aspect-ratio:1;border-radius:30%;display:grid;place-items:center;background:var(--accent);color:var(--on-accent);box-shadow:0 30px 60px -20px color-mix(in srgb,var(--accent) 80%,transparent);transform:translateZ(60px);animation:bob 6s ease-in-out infinite}
+.hero-card .big .ic{width:52%;height:52%;stroke-width:1.4}
+@keyframes bob{50%{transform:translateZ(60px) translateY(-12px) rotate(-3deg)}}
+.float-chip{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:16px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 18px 40px -18px rgba(0,0,0,.5),inset 0 0 0 1px color-mix(in srgb,var(--ink) 10%,transparent);font-size:.86rem;transform:translateZ(90px);animation:bob2 7s ease-in-out infinite}
+.float-chip b{font-family:var(--font-display);font-size:1.25rem;display:block;line-height:1}
+.float-chip small{color:var(--muted)}
+.float-chip .ic{color:var(--accent);width:26px;height:26px}
+.float-chip.c1{top:8%;left:-8%}
+.float-chip.c2{bottom:10%;right:-7%;animation-delay:-3s}
+.float-chip.c3{bottom:28%;left:-12%;animation-delay:-5s}
+@keyframes bob2{50%{translate:0 -10px}}
+.scroll-cue{position:absolute;bottom:28px;left:50%;translate:-50% 0;width:26px;height:42px;border-radius:14px;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--ink) 30%,transparent)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:9px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--accent);animation:cue 1.8s infinite}
+@keyframes cue{60%{transform:translateY(12px);opacity:0}100%{opacity:0}}
+
+/* ---------- marquee ---------- */
+.marquee{padding:22px 0;border-block:1px solid color-mix(in srgb,var(--ink) 10%,transparent);overflow:hidden;background:var(--surface);position:relative}
+.marquee .track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{display:inline-flex;align-items:center;gap:26px;padding-right:26px;font-family:var(--font-display);font-size:clamp(1.2rem,2.4vw,1.9rem);white-space:nowrap;font-weight:600}
+.marquee span .ic{color:var(--accent);width:20px;height:20px}
+.marquee span:nth-child(even){color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--ink) 55%,transparent)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ---------- stats ---------- */
+.stats{padding:70px 0}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{padding:30px 26px;border-radius:24px;background:var(--surface);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 8%,transparent);position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;inset:auto -30% -60% auto;width:160px;height:160px;border-radius:50%;background:var(--accent);opacity:.08;transition:transform .6s}
+.stat:hover::before{transform:scale(1.6)}
+.stat b{display:block;font-family:var(--font-display);font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1;letter-spacing:-.03em;color:var(--ink);font-weight:var(--display-weight)}
+.stat span{color:var(--muted);font-size:.92rem}
+
+/* ---------- section heads ---------- */
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
+.head p{max-width:44ch;margin:0;color:var(--muted)}
+
+/* ---------- services ---------- */
+.services .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{--mx:50%;--my:50%;position:relative;padding:34px 30px 32px;border-radius:26px;background:var(--surface);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 8%,transparent);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;transform-style:preserve-3d;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx) var(--my),color-mix(in srgb,var(--accent) 16%,transparent),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card:hover{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 45%,transparent),0 30px 60px -30px rgba(0,0,0,.35)}
+.card .ico{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);margin-bottom:26px;transition:transform .5s cubic-bezier(.3,1.6,.5,1),background .3s,color .3s}
+.card:hover .ico{transform:rotate(-8deg) scale(1.1);background:var(--accent);color:var(--on-accent)}
+.card .ico .ic{width:26px;height:26px}
+.card h3{margin-bottom:10px}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.card .num{position:absolute;top:26px;right:28px;font-family:var(--font-display);font-size:.85rem;color:color-mix(in srgb,var(--ink) 30%,transparent)}
+
+.callout{margin-top:28px;padding:26px 30px;border-radius:22px;display:flex;gap:18px;align-items:flex-start;background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 16%,transparent),color-mix(in srgb,var(--accent2) 12%,transparent));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 25%,transparent)}
+.callout .ic{color:var(--accent);width:28px;height:28px;margin-top:2px}
+.callout p{margin:0}
+
+/* ---------- why ---------- */
+.why .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.why .sticky{position:sticky;top:120px}
+.why .sticky p{color:var(--muted);max-width:38ch}
+.why-item{display:grid;grid-template-columns:auto 1fr;gap:24px;padding:34px 0;border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.why-item:last-child{border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.why-item .n{font-family:var(--font-display);font-size:3rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--accent);min-width:2ch;font-weight:700}
+.why-item h3{font-size:1.6rem;margin-bottom:8px}
+.why-item p{margin:0;color:var(--muted)}
+
+/* ---------- process ---------- */
+.process{background:var(--surface)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;top:31px;left:32px;right:32px;height:2px;background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.steps .line{position:absolute;top:31px;left:32px;right:32px;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:left;transform:scaleX(0);transition:transform 1.6s cubic-bezier(.6,0,.2,1)}
+.steps.in .line{transform:scaleX(1)}
+.step{position:relative;counter-increment:s}
+.step .dot{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--bg);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--ink) 14%,transparent);font-family:var(--font-display);font-weight:700;font-size:1.2rem;margin-bottom:22px;position:relative;z-index:1;transition:background .5s,color .5s,box-shadow .5s}
+.step .dot::before{content:"0" counter(s)}
+.steps.in .step .dot{background:var(--accent);color:var(--on-accent);box-shadow:0 0 0 8px color-mix(in srgb,var(--accent) 18%,transparent)}
+.steps.in .step:nth-child(3) .dot{transition-delay:.35s}.steps.in .step:nth-child(4) .dot{transition-delay:.75s}.steps.in .step:nth-child(5) .dot{transition-delay:1.15s}
+.step h3{font-size:1.2rem}
+
+/* ---------- reviews ---------- */
+.reviews .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.score{padding:40px;border-radius:30px;background:var(--accent);color:var(--on-accent);position:sticky;top:120px;overflow:hidden}
+.score::after{content:"";position:absolute;width:300px;height:300px;right:-120px;top:-120px;border-radius:50%;border:40px solid rgba(255,255,255,.12)}
+.score .big{font-family:var(--font-display);font-size:clamp(4.5rem,9vw,7rem);line-height:.9;letter-spacing:-.05em;font-weight:800}
+.score .stars{color:inherit;margin:14px 0 6px}
+.score .stars .ic{width:26px;height:26px;opacity:.25;transition:opacity .4s}
+.score .stars.lit .ic:not([style]){opacity:1}
+.score .stars.lit .ic:nth-child(2){transition-delay:.12s}.score .stars.lit .ic:nth-child(3){transition-delay:.24s}.score .stars.lit .ic:nth-child(4){transition-delay:.36s}.score .stars.lit .ic:nth-child(5){transition-delay:.48s}
+.score p{margin:0 0 24px;opacity:.85}
+.score .btn{background:rgba(0,0,0,.18);color:inherit}
+.score .btn:hover{background:rgba(0,0,0,.28)}
+.quotes{display:grid;gap:18px}
+.q{padding:34px;border-radius:26px;background:var(--surface);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 8%,transparent);position:relative}
+.q .ic.qm{width:40px;height:40px;color:var(--accent);margin-bottom:14px}
+.q blockquote{margin:0;font-family:var(--font-display);font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.25;letter-spacing:-.01em}
+.q footer{margin-top:18px;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.88rem}
+.q footer .stars .ic{width:15px;height:15px}
+.themes{padding:30px 34px;border-radius:26px;background:var(--surface);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 8%,transparent)}
+.themes h3{font-size:1rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-family:var(--font-body);font-weight:600;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:color-mix(in srgb,var(--accent) 10%,transparent);font-size:.93rem;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 22%,transparent)}
+.tag .ic{width:16px;height:16px;color:var(--accent)}
+.fine{font-size:.8rem;color:var(--muted);margin-top:14px}
+
+/* ---------- areas + hours ---------- */
+.info .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+.panel{padding:40px;border-radius:30px;background:var(--surface);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 8%,transparent);position:relative;overflow:hidden}
+.panel h3{font-size:1.8rem;margin-bottom:8px}
+.panel > p{color:var(--muted);margin:0 0 26px}
+.areas{display:flex;flex-wrap:wrap;gap:10px}
+.area{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:14px;background:var(--bg);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 10%,transparent);font-weight:500;transition:transform .3s,background .3s,color .3s}
+.area:hover{transform:translateY(-3px);background:var(--accent);color:var(--on-accent)}
+.area .ic{width:16px;height:16px;color:var(--accent);transition:color .3s}
+.area:hover .ic{color:inherit}
+.radar{position:absolute;right:-90px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:repeating-radial-gradient(circle,color-mix(in srgb,var(--accent) 22%,transparent) 0 1px,transparent 1px 26px);opacity:.6;pointer-events:none}
+.radar::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,color-mix(in srgb,var(--accent) 35%,transparent),transparent 25%);animation:spin 5s linear infinite}
+.hours table{width:100%;border-collapse:collapse}
+.hours td{padding:13px 0;border-bottom:1px dashed color-mix(in srgb,var(--ink) 14%,transparent)}
+.hours td:last-child{text-align:right;font-weight:600}
+.status{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:20px}
+.status i{width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 0 0 currentColor;animation:ping 1.8s infinite}
+.status.open{color:#16a34a;background:rgba(22,163,74,.12)}
+.status.closed{color:#dc2626;background:rgba(220,38,38,.12)}
+@keyframes ping{70%{box-shadow:0 0 0 8px transparent}}
+.addr{display:flex;gap:12px;align-items:flex-start;margin-top:22px;color:var(--muted)}
+.addr .ic{color:var(--accent);margin-top:3px}
+.addr a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--accent) 60%,transparent)}
+
+/* ---------- faq ---------- */
+.faq .wrap{max-width:900px}
+.faq details{border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.faq summary{list-style:none;cursor:pointer;padding:28px 0;display:flex;justify-content:space-between;gap:20px;align-items:center;font-family:var(--font-display);font-size:clamp(1.15rem,2vw,1.45rem);font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);transition:transform .4s,background .3s,color .3s}
+.faq details[open] summary .pm{transform:rotate(45deg);background:var(--accent);color:var(--on-accent)}
+.faq .ans{overflow:hidden;transition:height .45s cubic-bezier(.2,.8,.2,1)}
+.faq .ans p{margin:0;padding:0 0 28px;color:var(--muted);max-width:68ch}
+
+/* ---------- contact ---------- */
+.contact{padding-bottom:120px}
+.cta-box{border-radius:40px;padding:clamp(40px,6vw,80px);background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--accent) 30%,var(--surface)) 0%,var(--surface) 55%);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 10%,transparent);display:grid;grid-template-columns:1fr 1fr;gap:56px;position:relative;overflow:hidden}
+.cta-box h2{font-size:clamp(2.4rem,5.5vw,4.2rem);margin-bottom:20px}
+.cta-box > div > p{color:var(--muted);margin:0 0 30px}
+.contact-lines{display:grid;gap:12px}
+.cline{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:color-mix(in srgb,var(--bg) 70%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 9%,transparent);transition:transform .3s,box-shadow .3s}
+.cline:hover{transform:translateX(6px);box-shadow:inset 0 0 0 1px var(--accent)}
+.cline .ic{width:22px;height:22px;color:var(--accent)}
+.cline small{display:block;color:var(--muted);font-size:.78rem;line-height:1.2}
+.cline b{font-weight:600}
+form.quote{display:grid;gap:14px;align-content:start}
+.field{position:relative}
+.field input,.field textarea{width:100%;padding:24px 18px 10px;border-radius:16px;border:0;background:color-mix(in srgb,var(--bg) 80%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 14%,transparent);outline:none;transition:box-shadow .25s;resize:vertical}
+.field textarea{min-height:130px}
+.field input:focus,.field textarea:focus{box-shadow:inset 0 0 0 2px var(--accent)}
+.field label{position:absolute;left:18px;top:17px;color:var(--muted);pointer-events:none;transition:all .2s;font-size:1rem}
+.field input:focus+label,.field input:not(:placeholder-shown)+label,.field textarea:focus+label,.field textarea:not(:placeholder-shown)+label{top:7px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form.quote .btn{justify-content:center}
+.form-note{font-size:.8rem;color:var(--muted);margin:0}
+
+/* ---------- footer ---------- */
+footer.site{padding:50px 0 110px;border-top:1px solid color-mix(in srgb,var(--ink) 10%,transparent);font-size:.9rem;color:var(--muted)}
+footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.big-name{font-family:var(--font-display);font-weight:800;font-size:clamp(3rem,12vw,10rem);line-height:.85;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--ink) 20%,transparent);white-space:nowrap;overflow:hidden;padding:30px 0 10px;text-align:center;user-select:none}
+
+/* ---------- mobile bar + toast ---------- */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;gap:10px;padding:10px;border-radius:22px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -10px rgba(0,0,0,.4),inset 0 0 0 1px color-mix(in srgb,var(--ink) 10%,transparent);transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.mbar.show{transform:none}
+.mbar .btn{flex:1;justify-content:center}
+.toast{position:fixed;left:50%;bottom:100px;translate:-50% 30px;opacity:0;z-index:70;padding:14px 22px;border-radius:14px;background:var(--ink);color:var(--bg);font-size:.92rem;transition:all .4s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1;translate:-50% 0}
+
+/* ---------- reveal ---------- */
+[data-reveal]{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0) * 90ms)}
+[data-reveal="left"]{transform:translateX(-40px)}
+[data-reveal="scale"]{transform:scale(.92)}
+[data-reveal].in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .nav ul{display:none}
+  .nav ul.open{display:flex;position:fixed;inset:70px 12px auto;flex-direction:column;padding:24px;border-radius:22px;background:var(--surface);box-shadow:0 30px 60px -20px rgba(0,0,0,.5);font-size:1.1rem;gap:18px}
+  .menu-btn{display:block}
+  .nav .btn-primary.desk{display:none}
+  .hero .wrap,.why .wrap,.reviews .wrap,.info .wrap,.cta-box{grid-template-columns:1fr}
+  .hero-card{max-width:440px;width:100%;margin:0 auto}
+  .float-chip.c1{left:4%;top:5%}.float-chip.c2{right:4%;bottom:5%}.float-chip.c3{left:4%;bottom:24%}
+  .services .grid{grid-template-columns:1fr 1fr}
+  .stats .grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:40px}
+  .steps::before,.steps .line{display:none}
+  .why .sticky,.score{position:relative;top:0}
+  .mbar{display:flex}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .services .grid,.steps{grid-template-columns:1fr}
+  .row2{grid-template-columns:1fr}
+  .panel,.q,.themes{padding:28px}
+  .hero{padding-top:120px}
+  .float-chip{padding:9px 12px;font-size:.78rem}
+  .float-chip b{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+}
+
+</style>
+</head>
+<body>
+<div class="loader" aria-hidden="true"><div><div class="mono"><span style="animation-delay:0.00s">H</span><span style="animation-delay:0.08s">D</span></div><div class="bar"><i></i></div></div></div>
+<div class="progress"></div>
+
+<header class="nav"><div class="wrap">
+  <a href="#top" class="brand"><span class="badge"><b>HD</b></span>Housedoctor</a>
+  <nav><ul>
+    <li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#reviews">Reviews</a></li>
+    <li><a href="#areas">Areas</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn btn-primary btn-sm desk" href="tel:0409334288"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg> Call now</a>
+  <button class="menu-btn" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas aria-hidden="true"></canvas><div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap">
+    <div>
+      <div class="chip-cat fade-up"><span class="dot"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span>Handyman &amp; Fence Repair · VIC</div>
+      <h1><span class="w"><span style="transition-delay:0.35s">Fences</span></span> <span class="w"><span style="transition-delay:0.42s">fixed.</span></span> <span class="w"><span style="transition-delay:0.49s">Homes</span></span> <span class="w"><span style="transition-delay:0.56s"><em>looked</em></span></span> <span class="w"><span style="transition-delay:0.63s"><em>after.</em></span></span></h1>
+      <p class="lead fade-up d2">Housedoctor is John and his son Sam. John has been renovating houses for over 35 years. Sam specialises in landscaping, painting and many fence repairs, and they now work mostly for their own loyal customers in Melbourne&#x27;s east.</p>
+      <div class="ctas fade-up d3"><a class="btn btn-primary" href="tel:0409334288"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg> Call 0409 334 288</a><a class="btn btn-ghost" href="#services">Explore services <svg class="ic go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="meta fade-up d4"><span class="stars" role="img" aria-label="5.0 out of 5"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg></span><span><b style="color:var(--ink)">5.0</b> from 91 Google reviews</span></div>
+    </div>
+    <div class="fade-up d3">
+      <div class="hero-card">
+        <div class="rings"><i></i><i></i><i></i></div>
+        <div class="big"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></div>
+        <div class="float-chip c1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><span><b>5.0 ★</b><small>Google rating</small></span></div>
+        <div class="float-chip c2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>VIC</b><small>Melbourne&#x27;s eastern &amp; south-eastern suburbs</small></span></div>
+        <div class="float-chip c3"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span><b>35+</b><small>Years renovating</small></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Malvern <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Malvern East <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Armadale <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Camberwell <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Glen Iris <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Ashburton <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Mount Waverley <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Surrounding suburbs <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Handyman &amp; Fence Repair <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>5.0★ on Google <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Malvern <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Malvern East <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Armadale <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Camberwell <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Glen Iris <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Ashburton <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Mount Waverley <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Surrounding suburbs <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>Handyman &amp; Fence Repair <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span><span>5.0★ on Google <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></span></div></div>
+
+<section class="stats"><div class="wrap"><div class="grid"><div class="stat" data-reveal style="--i:0"><b data-count="5.0">5.0</b><span>Google rating</span></div><div class="stat" data-reveal style="--i:1"><b data-count="90+">90+</b><span>Google reviews</span></div><div class="stat" data-reveal style="--i:2"><b data-count="35+">35+</b><span>Years renovating</span></div><div class="stat" data-reveal style="--i:3"><b data-count="2">2</b><span>Generations</span></div></div></div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="head"><div data-reveal><div class="eyebrow">What we do</div><h2>Services built on <em>doing it right.</em></h2></div>
+  <p data-reveal>Handyman &amp; fence repair, father-and-son. Here's everything Housedoctor can help you with.</p></div>
+  <div class="grid"><article class="card" data-reveal style="--i:0"><span class="num">01</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6l2-3 2 3v15M10 21V6l2-3 2 3v15M16 21V6l2-3 2 3v15M2 10h20M2 16h20"/></svg></div><h3>Fence Repairs</h3><p>Leaning, rotten or storm-damaged fences put right, often without a full replacement.</p></article><article class="card" data-reveal style="--i:1"><span class="num">02</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21V6l3-3 3 3v15"/><path d="M5 21h14M9 10h6M9 15h6"/></svg></div><h3>Timber Post Replacement</h3><p>Rotted timber fence posts swapped out so the whole fence stands straight again.</p></article><article class="card" data-reveal style="--i:2"><span class="num">03</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19l7-7"/></svg></div><h3>Landscaping</h3><p>Garden tidy-ups and landscaping work to lift the outside of your home.</p></article><article class="card" data-reveal style="--i:0"><span class="num">04</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4l6 6-7 7-6-6zM7 11l-3 3a2.5 2.5 0 0 0 0 3.5c1 1 2.5 1 3.5 0l3-3"/><path d="M3 21c1.5 0 3-.5 3-2"/></svg></div><h3>Painting</h3><p>Interior and exterior painting with a tidy, careful finish.</p></article><article class="card" data-reveal style="--i:1"><span class="num">05</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8M14.7 6.3L13 4.6A4 4 0 0 0 7 10l-4 4 3 3"/></svg></div><h3>General Handyman</h3><p>The odd jobs list, sorted by people who have done it all before.</p></article><article class="card" data-reveal style="--i:2"><span class="num">06</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></svg></div><h3>Renovation Know-how</h3><p>More than 35 years of house renovation experience behind every job.</p></article></div>
+  
+</div></section>
+
+<section class="why" id="why"><div class="wrap">
+  <div class="sticky" data-reveal="left"><div class="eyebrow">Why locals choose us</div><h2>The difference is in the <em>details.</em></h2>
+  <p>A near-perfect 5.0-star reputation across 91 Google reviews doesn't happen by accident.</p></div>
+  <div><div class="why-item" data-reveal><span class="n">01</span><div><h3>Family-run</h3><p>Father and son. You know exactly who is turning up.</p></div></div><div class="why-item" data-reveal><span class="n">02</span><div><h3>Kept in the loop</h3><p>Reviewers say Sam keeps them updated from quote to completion.</p></div></div><div class="why-item" data-reveal><span class="n">03</span><div><h3>Repeat customers</h3><p>They work mostly for their own customer base, which says a lot.</p></div></div></div>
+</div></section>
+
+<section class="process"><div class="wrap">
+  <div class="head"><div data-reveal><div class="eyebrow">How it works</div><h2>Simple from <em>first call</em> to finish.</h2></div></div>
+  <div class="steps"><span class="line"></span><div class="step"><div class="dot"></div><h3>Call or text John &amp; Sam</h3></div><div class="step"><div class="dot"></div><h3>On-site look &amp; quote</h3></div><div class="step"><div class="dot"></div><h3>Job done properly</h3></div><div class="step"><div class="dot"></div><h3>Site left tidy</h3></div></div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+  <div class="score" data-reveal="scale">
+    <div class="big">5.0</div>
+    <span class="stars" role="img" aria-label="5.0 out of 5"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg></span>
+    <p>Average from 91 Google reviews</p>
+    <a class="btn" href="https://business.google.com/v/housedoctor-handyman-and-fence-repair/06969829247602552746/6c60/_" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12.2c0-.6-.1-1.2-.2-1.7H12v3.3h4.8a4.1 4.1 0 0 1-1.8 2.7v2.2h2.9c1.6-1.6 2.6-3.8 2.6-6.5z"/><path d="M12 21c2.4 0 4.5-.8 5.9-2.2L15 16.6c-.8.6-1.8.9-3 .9-2.3 0-4.3-1.6-5-3.7H4v2.3A9 9 0 0 0 12 21z"/><path d="M7 13.8a5.4 5.4 0 0 1 0-3.6V7.9H4a9 9 0 0 0 0 8.2z"/><path d="M12 6.5c1.3 0 2.5.5 3.4 1.3L18 5.3A9 9 0 0 0 4 7.9l3 2.3c.7-2.1 2.7-3.7 5-3.7z"/></svg> Read every review <svg class="ic go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="quotes">
+    <div data-reveal><div class="eyebrow">Reviews</div><h2>Don't take <em>our</em> word for it.</h2></div>
+    <figure class="q" data-reveal style="--i:0"><svg class="ic qm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6M15 7h4v4c0 3-1.5 5-4 6"/></svg><blockquote>“Punctual, professional and very easy to work with”</blockquote><footer><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12.2c0-.6-.1-1.2-.2-1.7H12v3.3h4.8a4.1 4.1 0 0 1-1.8 2.7v2.2h2.9c1.6-1.6 2.6-3.8 2.6-6.5z"/><path d="M12 21c2.4 0 4.5-.8 5.9-2.2L15 16.6c-.8.6-1.8.9-3 .9-2.3 0-4.3-1.6-5-3.7H4v2.3A9 9 0 0 0 12 21z"/><path d="M7 13.8a5.4 5.4 0 0 1 0-3.6V7.9H4a9 9 0 0 0 0 8.2z"/><path d="M12 6.5c1.3 0 2.5.5 3.4 1.3L18 5.3A9 9 0 0 0 4 7.9l3 2.3c.7-2.1 2.7-3.7 5-3.7z"/></svg> Google review excerpt</footer></figure>
+    <div class="themes" data-reveal><h3>What customers mention most</h3><div class="tags"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Sam keeps customers updated</span><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Quality fence work</span><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Leaning fences fixed well</span><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Reliable and on time</span></div>
+    <p class="fine">Quotes are short excerpts from public Google reviews. Rating and review count as listed on Google, December 2026.</p></div>
+  </div>
+</div></section>
+
+<section class="info" id="areas"><div class="wrap">
+  <div class="panel" data-reveal><div class="radar"></div><div class="eyebrow">Service area</div><h3>Where you'll find us</h3>
+    <p>Proudly local to Melbourne&#x27;s eastern &amp; south-eastern suburbs.</p><div class="areas"><span class="area"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Malvern</span><span class="area"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Malvern East</span><span class="area"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Armadale</span><span class="area"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Camberwell</span><span class="area"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Glen Iris</span><span class="area"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Ashburton</span><span class="area"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Mount Waverley</span><span class="area"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Surrounding suburbs</span></div></div>
+  <div class="panel hours" data-reveal style="--i:1"><div class="eyebrow">Hours</div><h3>When to reach us</h3><p></p>
+    <table><tr><td>Quotes</td><td>Call 0409 334 288</td></tr></table>
+    <div class="addr"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div>Melbourne&#x27;s eastern &amp; south-eastern suburbs<br><a href="https://www.google.com/maps/search/?api=1&query=Housedoctor+Melbourne%27s+eastern+%26+south-eastern+suburbs" target="_blank" rel="noopener">Open in Google Maps</a></div></div></div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <div data-reveal style="margin-bottom:30px"><div class="eyebrow">FAQ</div><h2>Good <em>questions.</em></h2></div>
+  <details data-reveal><summary>Can you fix a leaning fence instead of replacing it?<span class="pm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="ans"><p>Often, yes. Replacing rotten timber posts is one of their most common jobs, and it can save the cost of a whole new fence.</p></div></details><details data-reveal><summary>What areas do you cover?<span class="pm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="ans"><p>Melbourne&#x27;s eastern and south-eastern suburbs, including Malvern, Malvern East, Armadale, Camberwell, Glen Iris, Ashburton and Mount Waverley.</p></div></details><details data-reveal><summary>Do you do more than fences?<span class="pm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="ans"><p>Yes: landscaping, painting, general handyman work and renovation jobs too.</p></div></details>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="cta-box" data-reveal="scale">
+    <div><div class="eyebrow">Get in touch</div><h2>Let's get it <em>sorted.</em></h2>
+      <p>Tell us what you need and we'll get back to you with a straight answer.</p>
+      <div class="contact-lines"><a class="cline" href="tel:0409334288"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><small>Call or text</small><b>0409 334 288</b></span></a><a class="cline" href="https://business.google.com/v/housedoctor-handyman-and-fence-repair/06969829247602552746/6c60/_" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12.2c0-.6-.1-1.2-.2-1.7H12v3.3h4.8a4.1 4.1 0 0 1-1.8 2.7v2.2h2.9c1.6-1.6 2.6-3.8 2.6-6.5z"/><path d="M12 21c2.4 0 4.5-.8 5.9-2.2L15 16.6c-.8.6-1.8.9-3 .9-2.3 0-4.3-1.6-5-3.7H4v2.3A9 9 0 0 0 12 21z"/><path d="M7 13.8a5.4 5.4 0 0 1 0-3.6V7.9H4a9 9 0 0 0 0 8.2z"/><path d="M12 6.5c1.3 0 2.5.5 3.4 1.3L18 5.3A9 9 0 0 0 4 7.9l3 2.3c.7-2.1 2.7-3.7 5-3.7z"/></svg><span><small>5.0 ★ · 91 reviews</small><b>Google Business Profile</b></span></a><a class="cline" href="https://www.google.com/maps/search/?api=1&query=Housedoctor+Melbourne%27s+eastern+%26+south-eastern+suburbs" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg><span><small>Find us</small><b>Melbourne&#x27;s eastern &amp; south-eastern suburbs</b></span></a></div></div>
+    <form class="quote">
+      <div class="row2"><div class="field"><input id="n" name="name" placeholder=" " required><label for="n">Your name</label></div>
+      <div class="field"><input id="p" name="phone" type="tel" placeholder=" " required><label for="p">Phone</label></div></div>
+      <div class="field"><input id="s" name="suburb" placeholder=" "><label for="s">Suburb</label></div>
+      <div class="field"><textarea id="m" name="msg" placeholder=" " required></textarea><label for="m">What do you need done?</label></div>
+      <button class="btn btn-primary" type="submit">Send via SMS <svg class="ic go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="form-note">Opens your phone's messages app with your details filled in.</p>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<div class="big-name" aria-hidden="true" style="font-size:min(10rem,13.6vw)">Housedoctor</div>
+<footer class="site"><div class="wrap">
+  <span>© Housedoctor · Melbourne&#x27;s eastern &amp; south-eastern suburbs</span>
+  <span>5.0 ★ on <a href="https://business.google.com/v/housedoctor-handyman-and-fence-repair/06969829247602552746/6c60/_" target="_blank" rel="noopener" style="text-decoration:underline">Google</a></span>
+</div></footer>
+
+<div class="mbar"><a class="btn btn-primary" href="tel:0409334288"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg> Call</a><a class="btn btn-ghost" href="#contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/></svg> Quote</a></div>
+<div class="toast" role="status"></div>
+<script id="cfg" type="application/json">{"name": "Housedoctor", "phone": "0409 334 288", "tz": "Australia/Melbourne", "open": null, "effect": "sawdust", "accent": "#5d7b4f", "accent2": "#b8743a", "ink": "#2b2118", "contactUrl": "https://business.google.com/v/housedoctor-handyman-and-fence-repair/06969829247602552746/6c60/_"}</script>
+<script>(() => {
+  const CFG = JSON.parse(document.getElementById('cfg').textContent);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+
+  /* ---------- preloader ---------- */
+  const start = () => {
+    $('.loader')?.classList.add('done');
+    document.body.classList.add('ready');
+  };
+  window.addEventListener('load', () => setTimeout(start, reduce ? 0 : 900));
+  setTimeout(start, 2500); // fail-safe
+
+  /* ---------- header, progress, mobile bar ---------- */
+  const nav = $('header.nav'), prog = $('.progress'), mbar = $('.mbar');
+  const onScroll = () => {
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    nav.classList.toggle('scrolled', y > 30);
+    prog.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+    mbar?.classList.toggle('show', y > innerHeight * 0.6);
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  const menu = $('.nav ul');
+  $('.menu-btn')?.addEventListener('click', () => menu.classList.toggle('open'));
+  $$('.nav ul a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+  /* ---------- reveal on scroll ---------- */
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in');
+    if (e.target.matches('[data-count]')) count(e.target);
+    io.unobserve(e.target);
+  }), { threshold: 0.18, rootMargin: '0px 0px -40px 0px' });
+  $$('[data-reveal],.steps,[data-count],.score .stars').forEach(el => io.observe(el));
+  const starIO = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('lit')), { threshold: .5 });
+  $$('.score .stars').forEach(el => starIO.observe(el));
+
+  /* ---------- counters ---------- */
+  function count(el) {
+    const raw = el.dataset.count;
+    const m = raw.match(/^([^\d]*)([\d.]+)(.*)$/);
+    if (!m || reduce) return;
+    const [, pre, num, post] = m;
+    const target = parseFloat(num), dec = (num.split('.')[1] || '').length;
+    if (target > 10000) return;
+    const t0 = performance.now(), dur = 1600;
+    const tick = t => {
+      const p = Math.min(1, (t - t0) / dur), k = 1 - Math.pow(1 - p, 4);
+      el.textContent = pre + (target * k).toFixed(dec) + post;
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  /* ---------- tilt + spotlight cards ---------- */
+  const fine = matchMedia('(pointer:fine)').matches;
+  if (fine && !reduce) {
+    $$('.card').forEach(c => {
+      c.addEventListener('pointermove', e => {
+        const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        c.style.setProperty('--mx', x * 100 + '%'); c.style.setProperty('--my', y * 100 + '%');
+        c.style.transform = `perspective(900px) rotateX(${(0.5 - y) * 7}deg) rotateY(${(x - 0.5) * 9}deg) translateY(-4px)`;
+      });
+      c.addEventListener('pointerleave', () => c.style.transform = '');
+    });
+    const hc = $('.hero-card');
+    if (hc) addEventListener('pointermove', e => {
+      const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+      hc.style.transform = `perspective(1100px) rotateY(${x * 12}deg) rotateX(${-y * 10}deg)`;
+    });
+    $$('.btn').forEach(b => {
+      b.addEventListener('pointermove', e => {
+        const r = b.getBoundingClientRect();
+        b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px,${(e.clientY - r.top - r.height / 2) * .25}px)`;
+      });
+      b.addEventListener('pointerleave', () => b.style.transform = '');
+    });
+  }
+
+  /* ---------- FAQ smooth accordion ---------- */
+  $$('.faq details').forEach(d => {
+    const s = $('summary', d), a = $('.ans', d);
+    s.addEventListener('click', ev => {
+      ev.preventDefault();
+      if (d.open) {
+        a.style.height = a.scrollHeight + 'px';
+        requestAnimationFrame(() => a.style.height = '0px');
+        setTimeout(() => d.open = false, 420);
+      } else {
+        d.open = true; a.style.height = '0px';
+        requestAnimationFrame(() => a.style.height = a.scrollHeight + 'px');
+        setTimeout(() => a.style.height = 'auto', 460);
+      }
+    });
+  });
+
+  /* ---------- open-now badge ---------- */
+  const st = $('.status');
+  if (st && CFG.open) {
+    const parts = new Intl.DateTimeFormat('en-AU', { timeZone: CFG.tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+    const g = k => parts.find(p => p.type === k)?.value;
+    const day = g('weekday').toLowerCase().slice(0, 3), mins = (+g('hour') % 24) * 60 + +g('minute');
+    const span = CFG.open[day];
+    let open = false;
+    if (span) { const [a, b] = span.split('-').map(t => t.split(':').reduce((h, m) => +h * 60 + +m)); open = mins >= a && mins < b; }
+    st.classList.add(open ? 'open' : 'closed');
+    st.lastChild.textContent = open ? 'Open now' : 'Closed right now';
+    st.hidden = false;
+  }
+
+  /* ---------- quote form ---------- */
+  const toast = msg => { const t = $('.toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 4200); };
+  $('form.quote')?.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const body = `Hi ${CFG.name}, I'd like a quote.\nName: ${f.get('name')}\nPhone: ${f.get('phone')}\nSuburb: ${f.get('suburb')}\n${f.get('msg')}`;
+    if (CFG.phone) {
+      location.href = `sms:${CFG.phone.replace(/\s/g, '')}?&body=${encodeURIComponent(body)}`;
+      toast('Opening your messages app…');
+    } else {
+      navigator.clipboard?.writeText(body).catch(() => {});
+      toast('Message copied. Paste it when you contact them.');
+      setTimeout(() => open(CFG.contactUrl, '_blank', 'noopener'), 900);
+    }
+  });
+
+  /* ---------- hero canvas effects ---------- */
+  const cv = $('.hero canvas');
+  if (!cv || reduce) return;
+  const ctx = cv.getContext('2d');
+  let W, H, DPR = Math.min(devicePixelRatio || 1, 2), parts = [], t = 0;
+  const A = CFG.accent, B = CFG.accent2, INK = CFG.ink;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const resize = () => { W = cv.clientWidth; H = cv.clientHeight; cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0); init(); };
+  const alpha = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
+  let mouse = { x: -999, y: -999 };
+  cv.parentElement.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); mouse = { x: e.clientX - r.left, y: e.clientY - r.top }; });
+
+  const FX = {
+    chrome: {
+      init() { parts = Array.from({ length: 70 }, () => ({ x: rnd(0, W), y: rnd(0, H), r: rnd(1, 3.5), v: rnd(1.5, 4) })); },
+      draw() {
+        for (let i = 0; i < 3; i++) {
+          const x = ((t * (1.2 + i * .5) + i * 500) % (W + 800)) - 400;
+          const g = ctx.createLinearGradient(x, 0, x + 260, H);
+          g.addColorStop(0, 'transparent'); g.addColorStop(.5, alpha(B, .07)); g.addColorStop(1, 'transparent');
+          ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + 120, 0); ctx.lineTo(x + 380, H); ctx.lineTo(x + 260, H); ctx.fill();
+        }
+        parts.forEach(p => { p.y += p.v; p.x += p.v * .25; if (p.y > H) { p.y = -10; p.x = rnd(-100, W); }
+          ctx.fillStyle = alpha(B, .35); ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill(); });
+      }
+    },
+    bubbles: {
+      init() { parts = Array.from({ length: 45 }, () => ({ x: rnd(0, W), y: rnd(0, H), r: rnd(4, 26), v: rnd(.3, 1.1), w: rnd(0, 6) })); },
+      draw() {
+        parts.forEach(p => { p.y -= p.v; p.x += Math.sin(t / 60 + p.w) * .4; if (p.y < -40) { p.y = H + 40; p.x = rnd(0, W); }
+          const dx = p.x - mouse.x, dy = p.y - mouse.y, d = Math.hypot(dx, dy); if (d < 120) { p.x += dx / d * 2; p.y += dy / d * 2; }
+          ctx.strokeStyle = alpha(A, .35); ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.stroke();
+          ctx.fillStyle = alpha('#ffffff', .5); ctx.beginPath(); ctx.arc(p.x - p.r * .35, p.y - p.r * .35, p.r * .18, 0, 7); ctx.fill(); });
+      }
+    },
+    sawdust: {
+      init() { parts = Array.from({ length: 90 }, () => ({ x: rnd(0, W), y: rnd(0, H), r: rnd(1, 3), vx: rnd(-.3, .3), vy: rnd(.15, .6), c: Math.random() < .5 ? A : B })); },
+      draw() {
+        parts.forEach(p => { p.x += p.vx + Math.sin(t / 90 + p.y / 50) * .3; p.y += p.vy; if (p.y > H) { p.y = -5; p.x = rnd(0, W); }
+          ctx.fillStyle = alpha(p.c, .45); ctx.fillRect(p.x, p.y, p.r * 2, p.r); });
+        ctx.strokeStyle = alpha(INK, .05); ctx.lineWidth = 1;
+        for (let x = (t * .3) % 60 - 60; x < W; x += 60) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+      }
+    },
+    blueprint: {
+      init() { parts = Array.from({ length: 55 }, () => ({ x: rnd(0, W), y: rnd(0, H), vx: rnd(-.25, .25), vy: rnd(-.25, .25) })); },
+      draw() {
+        ctx.strokeStyle = alpha(B, .07); ctx.lineWidth = 1;
+        for (let x = 0; x < W; x += 48) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+        for (let y = 0; y < H; y += 48) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+        parts.forEach(p => { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; });
+        for (let i = 0; i < parts.length; i++) for (let j = i + 1; j < parts.length; j++) {
+          const a = parts[i], b = parts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+          if (d < 140) { ctx.strokeStyle = alpha(A, .28 * (1 - d / 140)); ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+        }
+        parts.forEach(p => { ctx.fillStyle = alpha(A, .7); ctx.fillRect(p.x - 1.5, p.y - 1.5, 3, 3); });
+      }
+    },
+    leaves: {
+      init() { parts = Array.from({ length: 34 }, () => ({ x: rnd(0, W), y: rnd(-H, H), s: rnd(8, 18), a: rnd(0, 6), va: rnd(-.03, .03), vy: rnd(.4, 1.1), c: Math.random() < .7 ? A : B })); },
+      draw() {
+        parts.forEach(p => { p.y += p.vy; p.x += Math.sin(t / 50 + p.s) * .8; p.a += p.va; if (p.y > H + 20) { p.y = -20; p.x = rnd(0, W); }
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.fillStyle = alpha(p.c, .55);
+          ctx.beginPath(); ctx.moveTo(0, -p.s); ctx.quadraticCurveTo(p.s * .8, 0, 0, p.s); ctx.quadraticCurveTo(-p.s * .8, 0, 0, -p.s); ctx.fill();
+          ctx.strokeStyle = alpha('#ffffff', .4); ctx.beginPath(); ctx.moveTo(0, -p.s); ctx.lineTo(0, p.s); ctx.stroke(); ctx.restore(); });
+      }
+    },
+    steam: {
+      init() { parts = Array.from({ length: 40 }, () => ({ x: rnd(0, W), y: rnd(0, H), r: rnd(30, 90), v: rnd(.3, .9), o: rnd(0, 6) })); },
+      draw() {
+        parts.forEach(p => { p.y -= p.v; p.x += Math.sin(t / 70 + p.o) * .6; if (p.y < -p.r) { p.y = H + p.r; p.x = rnd(0, W); }
+          const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r);
+          g.addColorStop(0, alpha(B, .09)); g.addColorStop(1, 'transparent'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill(); });
+        ctx.strokeStyle = alpha(A, .18); ctx.lineWidth = 2;
+        for (let k = 0; k < 4; k++) { ctx.beginPath(); for (let y = H; y > 0; y -= 8) { const x = W * (.15 + k * .23) + Math.sin(y / 40 + t / 30 + k) * 18; y === H ? ctx.moveTo(x, y) : ctx.lineTo(x, y); } ctx.stroke(); }
+      }
+    },
+    cracks: {
+      init() { parts = []; },
+      draw() {
+        ctx.strokeStyle = alpha(INK, .04);
+        for (let x = 0; x < W; x += 6) for (let y = (x * 7) % 11; y < H; y += 23) ctx.strokeRect(x, y, 1, 1);
+        if (parts.length < 9 && Math.random() < .04) parts.push({ pts: [[rnd(0, W), rnd(0, H)]], life: 0, dir: rnd(0, 6.28) });
+        parts.forEach(c => { c.life++;
+          if (c.life < 90) { const [x, y] = c.pts[c.pts.length - 1]; c.dir += rnd(-.6, .6); c.pts.push([x + Math.cos(c.dir) * 7, y + Math.sin(c.dir) * 7]); }
+          const a = c.life < 150 ? 1 : Math.max(0, 1 - (c.life - 150) / 60);
+          ctx.strokeStyle = alpha(A, .65 * a); ctx.lineWidth = 2; ctx.beginPath(); c.pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.stroke(); });
+        parts = parts.filter(c => c.life < 210);
+      }
+    },
+    tiles: {
+      init() { const s = 64; parts = []; for (let x = 0; x < W + s; x += s) for (let y = 0; y < H + s; y += s) parts.push({ x, y, s, ph: rnd(0, 6.28), sp: rnd(.01, .03) }); },
+      draw() {
+        parts.forEach(p => { const v = (Math.sin(t * p.sp + p.ph) + 1) / 2, d = Math.hypot(p.x + 32 - mouse.x, p.y + 32 - mouse.y), h = d < 160 ? 1 - d / 160 : 0;
+          ctx.fillStyle = alpha(v > .5 ? A : B, .05 + v * .07 + h * .25); ctx.fillRect(p.x + 3, p.y + 3, p.s - 6, p.s - 6); });
+      }
+    },
+    sparks: {
+      init() { parts = []; },
+      draw() {
+        if (Math.random() < .5) { const x = rnd(0, W), y = rnd(0, H); for (let i = 0; i < 8; i++) parts.push({ x, y, vx: rnd(-3, 3), vy: rnd(-3, 1), l: 1, c: Math.random() < .7 ? A : B }); }
+        parts.forEach(p => { p.x += p.vx; p.y += p.vy; p.vy += .08; p.l -= .015;
+          ctx.strokeStyle = alpha(p.c, Math.max(0, p.l) * .8); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x - p.vx * 3, p.y - p.vy * 3); ctx.stroke(); });
+        parts = parts.filter(p => p.l > 0).slice(-400);
+        if (t % 140 < 10) { ctx.strokeStyle = alpha(B, .5 - (t % 140) / 20); ctx.lineWidth = 1.5; ctx.beginPath(); let x = W * .1, y = rnd(0, H); ctx.moveTo(x, y); while (x < W * .9) { x += rnd(15, 40); y += rnd(-25, 25); ctx.lineTo(x, y); } ctx.stroke(); }
+      }
+    },
+  };
+  const fx = FX[CFG.effect] || FX.bubbles;
+  const init = () => fx.init();
+  resize(); addEventListener('resize', resize);
+  let visible = true;
+  new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(cv);
+  const loop = () => { if (visible) { t++; ctx.clearRect(0, 0, W, H); fx.draw(); } requestAnimationFrame(loop); };
+  loop();
+})();
+</script>
+</body>
+</html>
