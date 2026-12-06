@@ -1,9 +1,16 @@
 {
- "day": 0,
+ "day": 1,
  "voice": "am_michael",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
  "town": {},
- "posts": {},
- "next_post_date": null
+ "posts": {
+  "1": {
+   "youtube": {
+    "video_id": "AxYa7b61L04",
+    "url": "https://www.youtube.com/watch?v=AxYa7b61L04"
+   }
+  }
+ },
+ "next_post_date": "2026-12-07"
 }
