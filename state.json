@@ -30,17 +30,15 @@
      "video_id": "9maNQPtDdQ8",
      "url": "https://www.youtube.com/watch?v=9maNQPtDdQ8",
      "privacy": "private (taken down at owner request)"
+    },
+    "2": {
+     "video_id": "OSFsKi4sOeU",
+     "url": "https://www.youtube.com/watch?v=OSFsKi4sOeU"
     }
    },
    "enabled": true,
    "picks": {
     "1": "D"
-   },
-   "pending": {
-    "2": {
-     "video": "videos/day2-youtube.mp4",
-     "title": "Day 2/10: YOU build this fighter #Shorts"
-    }
    },
    "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
