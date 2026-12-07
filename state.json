@@ -36,6 +36,10 @@
     },
     "2": {
      "media_id": "18039244862887264"
+    },
+    "3": {
+     "media_id": "18647088592038527",
+     "url": "https://www.instagram.com/reel/Dgopdk8iqtf/"
     }
    },
    "picks": {
@@ -66,6 +70,7 @@
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
- "next_post_date": "2026-12-07",
- "date_zone": "Australia/Sydney"
+ "next_post_date": "2026-12-08",
+ "date_zone": "Australia/Sydney",
+ "youtube_day3_todo": "Instagram Day 3 was posted early at the owner's request (7 Dec, 4:11pm Sydney). YouTube Day 3 is made by a one-off run after the limit resets; it then sets day = 3. Until then day stays 2."
 }
