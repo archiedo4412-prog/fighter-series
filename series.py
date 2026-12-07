@@ -74,7 +74,8 @@ def make_spec(platform, key):
     day = s["day"] + 1; prev = day - 1
     fighter, slot, label = apply(P["fighter"], prev, key); P["fighter"] = fighter; P.setdefault("picks", {})[str(prev)] = key
     base = fighter.get("base", "fighter"); noun = fighter.get("name") or base
-    segs = [{"text": f"Day {WORDS[day]} of ten."}]
+    built = P["fighter"].get("name") or P["fighter"].get("base")
+    segs = [{"text": f"Day {WORDS[day]}. This {built} was built by you.", "hook": True}] if day >= 3 and built else [{"text": f"Day {WORDS[day]} of ten."}]
     if slot == "base":
         segs += [{"text": "You voted, and your fighter is...", "pause": .7}, {"text": f"the {label}!", "reveal": True, "pause": .4}]
     elif slot == "name":
@@ -86,7 +87,8 @@ def make_spec(platform, key):
         nslot, thing, nopts = MENU[day]
         segs += [{"text": f"So you choose its {thing}.", "options": True},
                  {"text": " ".join(f"{k}, {l}." for k, l, *_ in nopts), "optlist": True},
-                 {"text": "Comment A, B, C or D. The most liked comment wins, and " + ("tomorrow, it fights " + rival + "'s fighter!" if day == 9 else f"day {WORDS[day + 1]} drops tomorrow.")}]
+                 {"text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."},
+                 {"text": ("Follow, so you don't miss the big fight tomorrow!" if day == 9 else f"Follow, so you don't miss day {WORDS[day + 1]}!"), "follow": True}]
         options = [{"key": k, "label": l, "element": e} for k, l, _, e in nopts]
     else:
         segs.append({"text": f"Tomorrow, {label} fights {rival}'s fighter. Don't miss it."}); options = []
@@ -112,7 +114,7 @@ def caption(platform):
     nslot, thing, nopts = MENU[day]
     lines = "\n".join(f"{k} {l}" for k, l, *_ in nopts)
     return (f"Day {day}/10 🥊 YOU build this fighter. Every day the TOP COMMENT decides the next upgrade, and on Day 10 it fights {rival}'s fighter.\n\n"
-            f"Today: pick its {thing}!\n{lines}\n\nComment A, B, C or D 👇 Most-liked comment wins. Day {day + 1} drops tomorrow!\n\n"
+            f"Today: pick its {thing}!\n{lines}\n\nComment A, B, C or D 👇 and add your own idea: the best ones get built in! Most-liked comment wins.\n\nFollow so you don't miss Day {day + 1} 🔔\n\n"
             "#youdecide #chooseyourfighter #commentdecides #interactive #youtubevsinstagram #animation #fighter")
 
 if __name__ == "__main__":

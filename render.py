@@ -277,6 +277,7 @@ def render(spec, out):
     t_rev = next((s["t0"] for s in segs if s.get("reveal")), None)
     t_opt = next((s["t0"] for s in segs if s.get("options")), 1e9)
     ol = next((s for s in segs if s.get("optlist")), None)
+    t_fol = next((s["t0"] for s in segs if s.get("follow")), None); t_hook = next((s for s in segs if s.get("hook")), None)
     pk = {s["perk"]: s for s in segs if "perk" in s}; part = f_after.get(slot); perks = (spec.get("perks") or (part.get("perks", []) if isinstance(part, dict) else [])) if pk else []
     total = len(voice) / SR + 1.6
     mix = make_mix(voice, total, t_rev)
@@ -339,7 +340,9 @@ def render(spec, out):
                 y = 1330 + j * 112 + int(max(0, 1 - (t - pk[j]["t0"]) / .25) * 50); on = pk[j]["t0"] <= t < pk[j]["t1"]
                 d.rounded_rectangle((90, y, 990, y + 96), 24, fill="#3a1a66" if on else "#1d0c3a", outline=WHITE if on else "#9a5cff", width=6)
                 d.text((130, y + 48), "POWER " + str(j + 1), font=F("anton.woff", 40), fill=(190, 120, 255), anchor="lm")
-                lf = fit(d, pp["name"].upper(), "anton.woff", 52, 600); d.text((340, y + 48), pp["name"].upper(), font=lf, fill=WHITE, anchor="lm")
+                lf = fit(d, pp["name"].upper(), "anton.woff", 52, 400 if pp.get("from") else 600); d.text((340, y + 48), pp["name"].upper(), font=lf, fill=WHITE, anchor="lm")
+                if pp.get("from"):
+                    d.rounded_rectangle((770, y + 24, 970, y + 72), 16, fill=GOLD); text_c(d, (870, y + 48), "VIEWER IDEA", F("anton.woff", 30), INK)
         elif t < t_opt:
             labels = ["Attack", "Defence", "Speed", "Magic"]
             p = min(1, max(0, (t - (t_rev or 0)) / .8)) if revealed else 0
@@ -360,6 +363,16 @@ def render(spec, out):
                 text_c(d, (x + 60, y + 72), o["key"], F("anton.woff", 52), INK)
                 lf = fit(d, o["label"], "chakra-bold.woff", 40, 270)
                 d.text((x + 116, y + 72), o["label"], font=lf, fill=WHITE, anchor="lm")
+        if t_hook and t < t_hook["t1"] + .2:  # opening hook
+            k = min(1, t / .25); y = int(1060 - 40 * (1 - k))
+            d.rounded_rectangle((170, y - 50, 910, y + 50), 30, fill=GOLD); text_c(d, (540, y), "BUILT BY YOU", F("anton.woff", 80), INK)
+        if t_fol is not None and t >= t_fol:  # follow ask
+            k = min(1, (t - t_fol) / .25); pulse = 1 + .04 * math.sin((t - t_fol) * 8)
+            ov = Image.new("RGBA", (W, H), (10, 4, 24, int(170 * k))); fr.alpha_composite(ov); d = ImageDraw.Draw(fr)
+            bw, bh = int(820 * pulse), int(220 * pulse); y = 1500
+            d.rounded_rectangle((540 - bw // 2, y - bh // 2, 540 + bw // 2, y + bh // 2), 50, fill=PINK, outline=WHITE, width=8)
+            nxt = "THE FINAL FIGHT" if spec["day"] == 9 else f"DAY {spec['day'] + 1}"
+            text_c(d, (540, y - 38), "FOLLOW", F("anton.woff", 110), WHITE, stroke=6); text_c(d, (540, y + 62), f"DON'T MISS {nxt}", F("anton.woff", 56), WHITE, stroke=4)
         if t_rev is not None and 0 <= t - t_rev < .25:
             fl = Image.new("RGBA", (W, H), (255, 255, 255, int(200 * (1 - (t - t_rev) / .25)))); fr.alpha_composite(fl)
         ff.stdin.write(fr.convert("RGB").tobytes())
