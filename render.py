@@ -277,7 +277,8 @@ def render(spec, out):
     t_rev = next((s["t0"] for s in segs if s.get("reveal")), None)
     t_opt = next((s["t0"] for s in segs if s.get("options")), 1e9)
     ol = next((s for s in segs if s.get("optlist")), None)
-    t_fol = next((s["t0"] for s in segs if s.get("follow")), None); t_hook = next((s for s in segs if s.get("hook")), None)
+    t_fol = next((s["t0"] for s in segs if s.get("follow")), None); idea = next((s for s in segs if s.get("idea")), None)
+    t_hook = next((s for s in segs if s.get("hook")), None)
     pk = {s["perk"]: s for s in segs if "perk" in s}; part = f_after.get(slot); perks = (spec.get("perks") or (part.get("perks", []) if isinstance(part, dict) else [])) if pk else []
     total = len(voice) / SR + 1.6
     mix = make_mix(voice, total, t_rev)
@@ -366,6 +367,22 @@ def render(spec, out):
         if t_hook and t < t_hook["t1"] + .2:  # opening hook
             k = min(1, t / .25); y = int(1060 - 40 * (1 - k))
             d.rounded_rectangle((170, y - 50, 910, y + 50), 30, fill=GOLD); text_c(d, (540, y), "BUILT BY YOU", F("anton.woff", 80), INK)
+        if idea and idea["t0"] <= t < (t_fol or 1e9):  # "should we add this as well?"
+            k = min(1, (t - idea["t0"]) / .25)
+            ov = Image.new("RGBA", (W, H), (10, 4, 24, int(190 * k))); fr.alpha_composite(ov); d = ImageDraw.Draw(fr)
+            y0 = 560 + int(60 * (1 - k))
+            d.rounded_rectangle((70, y0, 1010, y0 + 820), 50, fill="#1d0c3a", outline=GOLD, width=8)
+            d.rounded_rectangle((330, y0 - 40, 750, y0 + 40), 30, fill=GOLD); text_c(d, (540, y0), "VIEWER IDEA", F("anton.woff", 52), INK)
+            fq = F("anton.woff", 76); words, lines, cur = ("“" + idea["idea"].upper() + "”").split(), [], ""
+            for w_ in words:
+                tt = (cur + " " + w_).strip()
+                if d.textlength(tt, font=fq) <= 820: cur = tt
+                else: lines.append(cur); cur = w_
+            lines.append(cur); lines = lines[:5]; yy = y0 + 330 - (len(lines) - 1) * 46
+            for l_ in lines: text_c(d, (540, yy), l_, fq, WHITE); yy += 92
+            text_c(d, (540, y0 + 640), "SHOULD WE ADD THIS TOO?", F("anton.woff", 66), GOLD)
+            for j_, (lab, col) in enumerate((("YES", CYAN), ("NO", PINK))):
+                x_ = 330 + j_ * 420; d.rounded_rectangle((x_ - 150, y0 + 690, x_ + 150, y0 + 780), 30, fill=col); text_c(d, (x_, y0 + 735), lab, F("anton.woff", 60), INK)
         if t_fol is not None and t >= t_fol:  # follow ask
             k = min(1, (t - t_fol) / .25); pulse = 1 + .04 * math.sin((t - t_fol) * 8)
             ov = Image.new("RGBA", (W, H), (10, 4, 24, int(170 * k))); fr.alpha_composite(ov); d = ImageDraw.Draw(fr)

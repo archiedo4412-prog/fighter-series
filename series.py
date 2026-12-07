@@ -1,7 +1,8 @@
 """State and scripts for the 10-day "YOU build this fighter" series.
 
   python3 series.py tally <comments.json>            -> winning option from a comment dump
-  python3 series.py spec <platform> <key> <out.json>   -> apply yesterday's winner, write today's video spec
+  python3 series.py spec <platform> <key> <out.json> ["viewer idea"]  -> apply yesterday's winner, write today's video spec;
+      the optional idea (from yesterday's comments) is shown at the end with "Should we add this as well?"
   python3 series.py fight <out.json>                   -> Day 10 fight spec (Instagram vs YouTube)
   python3 series.py caption <platform>                 -> today's caption / description text
 State lives in state.json beside this file.
@@ -69,7 +70,7 @@ def apply(fighter, day, key):
     else: fighter[slot] = val
     return fighter, slot, label
 
-def make_spec(platform, key):
+def make_spec(platform, key, idea=None):
     s = load(); P = s["platforms"][platform]; rival = "YouTube" if platform == "instagram" else "Instagram"
     day = s["day"] + 1; prev = day - 1
     fighter, slot, label = apply(P["fighter"], prev, key); P["fighter"] = fighter; P.setdefault("picks", {})[str(prev)] = key
@@ -88,6 +89,7 @@ def make_spec(platform, key):
         segs += [{"text": f"So you choose its {thing}.", "options": True},
                  {"text": " ".join(f"{k}, {l}." for k, l, *_ in nopts), "optlist": True},
                  {"text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."},
+                 *([{"text": f"And one of you asked for this. {idea.rstrip('.!')}. Should we add this as well? Comment yes or no!", "idea": idea, "pause": .3}] if idea else []),
                  {"text": ("Follow, so you don't miss the big fight tomorrow!" if day == 9 else f"Follow, so you don't miss day {WORDS[day + 1]}!"), "follow": True}]
         options = [{"key": k, "label": l, "element": e} for k, l, _, e in nopts]
     else:
@@ -122,7 +124,7 @@ if __name__ == "__main__":
     if cmd == "tally":
         s = load(); print(json.dumps(tally(json.load(open(sys.argv[2])), s["day"]), indent=1))
     elif cmd == "spec":
-        json.dump(make_spec(sys.argv[2], sys.argv[3]), open(sys.argv[4], "w"), indent=1); print("wrote", sys.argv[4])
+        json.dump(make_spec(sys.argv[2], sys.argv[3], sys.argv[5] if len(sys.argv) > 5 else None), open(sys.argv[4], "w"), indent=1); print("wrote", sys.argv[4])
     elif cmd == "fight":
         json.dump(fight_spec(), open(sys.argv[2], "w"), indent=1); print("wrote", sys.argv[2])
     elif cmd == "caption":

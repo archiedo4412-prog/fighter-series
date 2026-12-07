@@ -45,6 +45,15 @@ Record the new `media_id` and `video_id` in `state.json` under `posts[N]`. Then 
 Reply to the winning comment on each platform, for example:
 "Your pick won! Check out Day N to see it 🔥"
 
+## Viewer idea question (end of every video)
+
+When counting yesterday's comments, also pick ONE viewer idea for the fighter (a power, a look, a trick) that isn't already built in.
+Keep it kid-friendly and short (at most 12 words, in the viewer's words where possible; skip names, links and anything rude).
+Pass it as the last argument: `python3 series.py spec <platform> <key> <out.json> "<idea>"`. The video shows it on a "VIEWER IDEA" card and asks
+"Should we add this as well? Comment yes or no!". Save it in state.json as `platforms.<platform>.asked_idea` = {"text", "comment_id", "day"}.
+Next day, read the yes/no comments: if yes wins (or nobody says no), build it in as a perk with `"from": <comment_id>` and thank that viewer.
+If there are no ideas in the comments, leave the argument out.
+
 ## YouTube has its own fighter
 
 The owner turned YouTube back on (5 Dec 2026). YouTube builds a DIFFERENT fighter from its own comments (Day 1: Wizard, while Instagram picked Robot), so the two videos are never the same.
