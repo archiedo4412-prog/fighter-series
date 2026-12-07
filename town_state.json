@@ -3,7 +3,9 @@
  "voice": "am_michael",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
- "town": {},
+ "town": {
+  "shop": "pizza"
+ },
  "posts": {
   "1": {
    "youtube": {
@@ -12,5 +14,8 @@
    }
   }
  },
- "next_post_date": "2026-12-07"
+ "next_post_date": "2026-12-07",
+ "picks": {
+  "1": "A"
+ }
 }

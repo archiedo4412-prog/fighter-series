@@ -1,0 +1,66 @@
+{
+ "day": 2,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza"
+ },
+ "reveal": {
+  "slot": "shop",
+  "label": "Pizza place"
+ },
+ "next_slot": "rescue",
+ "options": [
+  {
+   "key": "A",
+   "label": "Fire station",
+   "color": "#e63946"
+  },
+  {
+   "key": "B",
+   "label": "Police station",
+   "color": "#3a5bd9"
+  },
+  {
+   "key": "C",
+   "label": "Hospital",
+   "color": "#f6f7fb"
+  },
+  {
+   "key": "D",
+   "label": "Superhero HQ",
+   "color": "#ffd23f"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day two of ten."
+  },
+  {
+   "text": "You voted, and the first thing in town is...",
+   "pause": 0.7
+  },
+  {
+   "text": "Pizza place!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "And to whoever asked for a hadron collider... keep watching."
+  },
+  {
+   "text": "People are moving in. But who keeps them safe?"
+  },
+  {
+   "text": "So you choose its rescue team.",
+   "options": true
+  },
+  {
+   "text": "A, Fire station. B, Police station. C, Hospital. D, Superhero HQ.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day three drops tomorrow."
+  }
+ ]
+}
