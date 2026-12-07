@@ -277,7 +277,7 @@ def render(spec, out):
     t_rev = next((s["t0"] for s in segs if s.get("reveal")), None)
     t_opt = next((s["t0"] for s in segs if s.get("options")), 1e9)
     ol = next((s for s in segs if s.get("optlist")), None)
-    pk = {s["perk"]: s for s in segs if "perk" in s}; perks = (f_after.get("weapon") or {}).get("perks", []) if pk else []
+    pk = {s["perk"]: s for s in segs if "perk" in s}; part = f_after.get(slot); perks = (spec.get("perks") or (part.get("perks", []) if isinstance(part, dict) else [])) if pk else []
     total = len(voice) / SR + 1.6
     mix = make_mix(voice, total, t_rev)
     wav = out + ".wav"
