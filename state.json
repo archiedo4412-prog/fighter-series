@@ -1,5 +1,5 @@
 {
- "day": 2,
+ "day": 3,
  "voice": "am_michael",
  "post_time": "00:05 America/Los_Angeles (right after YouTube's upload limit resets; 7:05pm in Sydney)",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
@@ -64,6 +64,10 @@
     "2": {
      "video_id": "OSFsKi4sOeU",
      "url": "https://www.youtube.com/watch?v=OSFsKi4sOeU"
+    },
+    "3": {
+     "video_id": "frg9fs2LKx8",
+     "url": "https://www.youtube.com/watch?v=frg9fs2LKx8"
     }
    },
    "enabled": true,
@@ -76,6 +80,5 @@
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
  "next_post_date": "2026-12-08",
- "date_zone": "Australia/Sydney",
- "youtube_day3_todo": "Instagram Day 3 was posted early at the owner's request (7 Dec, 4:11pm Sydney). YouTube Day 3 is made by a one-off run after the limit resets; it then sets day = 3. Until then day stays 2."
+ "date_zone": "Australia/Sydney"
 }
