@@ -10,3 +10,9 @@ A 10-day interactive series for Instagram Reels and YouTube Shorts. Each day the
 ## Myth or Fact?
 
 A second series in `myth-or-fact/`: a daily facts quiz hosted by the robot. See `myth-or-fact/README.md`.
+
+## Short names (the owner uses these)
+
+- **fs<N>** = fighter series, day N (e.g. fs4 = Day 4)
+- **ts<N>** = town series, day N (made in the separate "Roblox town videos" session)
+- **mf<N>** = Myth or Fact, episode N
