@@ -1,0 +1,67 @@
+{
+ "day": 3,
+ "platform": "YouTube",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "wizard",
+  "weapon": {
+   "kind": "hammer",
+   "element": "ice"
+  }
+ },
+ "reveal": {
+  "slot": "weapon",
+  "label": "Ice hammer"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Gold armour",
+   "element": "gold"
+  },
+  {
+   "key": "B",
+   "label": "Crystal armour",
+   "element": "ice"
+  },
+  {
+   "key": "C",
+   "label": "Shadow armour",
+   "element": "shadow"
+  },
+  {
+   "key": "D",
+   "label": "Lava armour",
+   "element": "fire"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day three of ten."
+  },
+  {
+   "text": "You voted, and your wizard gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Ice hammer!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "Strong attack, but zero defence. One good hit and it's over."
+  },
+  {
+   "text": "So you choose its armour.",
+   "options": true
+  },
+  {
+   "text": "A, Gold armour. B, Crystal armour. C, Shadow armour. D, Lava armour.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day four drops tomorrow."
+  }
+ ]
+}

@@ -49,7 +49,11 @@
   },
   "youtube": {
    "fighter": {
-    "base": "wizard"
+    "base": "wizard",
+    "weapon": {
+     "kind": "hammer",
+     "element": "ice"
+    }
    },
    "posts": {
     "1": {
@@ -64,7 +68,8 @@
    },
    "enabled": true,
    "picks": {
-    "1": "D"
+    "1": "D",
+    "2": "C"
    },
    "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
