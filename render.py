@@ -277,6 +277,7 @@ def render(spec, out):
     t_rev = next((s["t0"] for s in segs if s.get("reveal")), None)
     t_opt = next((s["t0"] for s in segs if s.get("options")), 1e9)
     ol = next((s for s in segs if s.get("optlist")), None)
+    pk = {s["perk"]: s for s in segs if "perk" in s}; perks = (f_after.get("weapon") or {}).get("perks", []) if pk else []
     total = len(voice) / SR + 1.6
     mix = make_mix(voice, total, t_rev)
     wav = out + ".wav"
@@ -298,7 +299,22 @@ def render(spec, out):
             a = aura.copy(); a.putalpha(a.split()[3].point(lambda v, p=.75 + .25 * math.sin(t * 6): int(v * p)))
             fr.alpha_composite(a, (540 - 450, 340))
         fw, fh = int(700 * sc), int(850 * sc); im = fimg if sc == 1 else fimg.resize((fw, fh), Image.BILINEAR)
+        if 1 in pk and pk[1]["t0"] <= t < pk[1]["t1"]:  # shadow walk: sink into a shadow and rise again
+            k = (t - pk[1]["t0"]) / max(.1, pk[1]["t1"] - pk[1]["t0"]); a = abs(math.sin(k * math.pi * 2))
+            d.ellipse((240, 1150, 840, 1230), fill=(10, 0, 25))
+            im = im.copy(); im.putalpha(im.split()[3].point(lambda v, a=a: int(v * (1 - .85 * a))))
         fr.alpha_composite(im, (540 - fw // 2, int(370 + bob - (fh - 850) / 2)))
+        if 0 in pk and pk[0]["t0"] <= t < pk[0]["t1"]:  # shadow strike: arrow flies into a shadow on the floor
+            k = ((t - pk[0]["t0"]) % 1.2) / 1.2; x = int(-100 + k * 1300)
+            d.ellipse((760, 1140, 1060, 1200), fill=(10, 0, 25)); d.line([(x - 220, 1060 + k * 110), (x, 1080 + k * 110)], fill=(170, 90, 255), width=14)
+            d.polygon([(x + 30, 1080 + k * 110), (x - 10, 1060 + k * 110), (x - 10, 1100 + k * 110)], fill=(210, 160, 255))
+        if 2 in pk and pk[2]["t0"] <= t < pk[2]["t1"] + .4:  # life-drain explosion every tenth shot
+            k = ((t - pk[2]["t0"]) % 1.0); r = int(60 + 520 * k)
+            ring = Image.new("RGBA", (W, H), (0, 0, 0, 0)); rd = ImageDraw.Draw(ring)
+            rd.ellipse((540 - r, 780 - r, 540 + r, 780 + r), outline=(160, 60, 255, int(230 * (1 - k))), width=40)
+            rd.ellipse((540 - r // 3, 780 - r // 3, 540 + r // 3, 780 + r // 3), fill=(120, 255, 140, int(120 * (1 - k))))
+            fr.alpha_composite(ring)
+            text_c(d, (900, 520), "x10", F("anton.woff", 90), (190, 120, 255), stroke=6)
         if revealed and side is not None:
             fr.alpha_composite(side, (800, int(420 + math.sin(t * 3) * 18)))
         # title
@@ -317,6 +333,13 @@ def render(spec, out):
         # panel
         if t < t_opt and spec.get("mystery"):
             pass
+        elif t < t_opt and pk and t >= pk[0]["t0"]:
+            for j, pp in enumerate(perks):
+                if j not in pk or t < pk[j]["t0"]: continue
+                y = 1330 + j * 112 + int(max(0, 1 - (t - pk[j]["t0"]) / .25) * 50); on = pk[j]["t0"] <= t < pk[j]["t1"]
+                d.rounded_rectangle((90, y, 990, y + 96), 24, fill="#3a1a66" if on else "#1d0c3a", outline=WHITE if on else "#9a5cff", width=6)
+                d.text((130, y + 48), "POWER " + str(j + 1), font=F("anton.woff", 40), fill=(190, 120, 255), anchor="lm")
+                lf = fit(d, pp["name"].upper(), "anton.woff", 52, 600); d.text((340, y + 48), pp["name"].upper(), font=lf, fill=WHITE, anchor="lm")
         elif t < t_opt:
             labels = ["Attack", "Defence", "Speed", "Magic"]
             p = min(1, max(0, (t - (t_rev or 0)) / .8)) if revealed else 0

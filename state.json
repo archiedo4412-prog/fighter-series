@@ -6,7 +6,28 @@
  "platforms": {
   "instagram": {
    "fighter": {
-    "base": "robot"
+    "base": "robot",
+    "weapon": {
+     "kind": "bow",
+     "element": "shadow",
+     "perks": [
+      {
+       "name": "Shadow Strike",
+       "text": "Its arrows hit an enemy's shadow, and the hit lands whenever you choose.",
+       "from": "18510823465097700"
+      },
+      {
+       "name": "Shadow Walk",
+       "text": "It can slip into its own shadow and move through it.",
+       "from": "18510823465097700"
+      },
+      {
+       "name": "Life Drain Blast",
+       "text": "And every tenth arrow explodes, draining the enemy's life force.",
+       "from": "18136103995879617"
+      }
+     ]
+    }
    },
    "posts": {
     "1": {
@@ -18,7 +39,8 @@
     }
    },
    "picks": {
-    "1": "A"
+    "1": "A",
+    "2": "D"
    }
   },
   "youtube": {
