@@ -50,11 +50,16 @@ def tally(rows, day):
     opts = MENU[day][2]; votes = {k: 0 for k, *_ in opts}; best = None
     for r in rows:
         t = str(r.get("comment_text") or r.get("text") or ""); k = None
-        m = re.search(r"(?:^|[^a-z])([abcd])(?![a-z])", t, re.I)
+        # a letter at the start ("C", "D please"), else the option's name ("shadow armor..."),
+        # else a lone letter anywhere, but only in short comments (long ones say "a" as a word)
+        m = re.match(r"\s*([abcd])(?![a-z])", t, re.I)
         if m: k = m.group(1).upper()
         else:
             for kk, label, *_ in opts:
                 if label.split()[0].lower() in t.lower(): k = kk; break
+            if not k and len(t) <= 25:
+                m = re.search(r"(?:^|[^a-z])([abcd])(?![a-z])", t, re.I)
+                if m: k = m.group(1).upper()
         if not k: continue
         votes[k] += 1; likes = int(r.get("comment_like_count") or r.get("like_count") or 0)
         if best is None or likes > best["likes"]: best = {"key": k, "likes": likes, "comment_id": r.get("comment_id"), "text": t}

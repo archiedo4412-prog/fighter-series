@@ -1,0 +1,75 @@
+{
+ "day": 4,
+ "platform": "YouTube",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "wizard",
+  "weapon": {
+   "kind": "hammer",
+   "element": "ice"
+  },
+  "armor": {
+   "element": "fire"
+  }
+ },
+ "reveal": {
+  "slot": "armor",
+  "label": "Lava armour"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Fire aura",
+   "element": "fire"
+  },
+  {
+   "key": "B",
+   "label": "Lightning aura",
+   "element": "lightning"
+  },
+  {
+   "key": "C",
+   "label": "Poison aura",
+   "element": "poison"
+  },
+  {
+   "key": "D",
+   "label": "Plasma aura",
+   "element": "plasma"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day four. This wizard was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your wizard gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Lava armour!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "Tough to hurt now, but it still needs a real power."
+  },
+  {
+   "text": "So you choose its superpower.",
+   "options": true
+  },
+  {
+   "text": "A, Fire aura. B, Lightning aura. C, Poison aura. D, Plasma aura.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "Follow, so you don't miss day five!",
+   "follow": true
+  }
+ ]
+}

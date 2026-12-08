@@ -1,0 +1,118 @@
+{
+ "day": 4,
+ "platform": "Instagram",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "robot",
+  "weapon": {
+   "kind": "bow",
+   "element": "shadow",
+   "perks": [
+    {
+     "name": "Shadow Strike",
+     "text": "Its arrows hit an enemy's shadow, and the hit lands whenever you choose.",
+     "from": "18510823465097700"
+    },
+    {
+     "name": "Shadow Walk",
+     "text": "It can slip into its own shadow and move through it.",
+     "from": "18510823465097700"
+    },
+    {
+     "name": "Life Drain Blast",
+     "text": "And every tenth arrow explodes, draining the enemy's life force.",
+     "from": "18136103995879617"
+    }
+   ]
+  },
+  "armor": {
+   "element": "shadow",
+   "perks": [
+    {
+     "name": "Shadow Decoy",
+     "text": "It can make a shadow copy of itself for ten seconds. The enemy attacks the copy instead.",
+     "from": "18156916501554136"
+    },
+    {
+     "name": "Shadow Guard",
+     "text": "In shadow mode, it shrugs off the first hit, and every hit after that does half damage.",
+     "from": "18156916501554136"
+    }
+   ]
+  }
+ },
+ "reveal": {
+  "slot": "armor",
+  "label": "Shadow armour"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Fire aura",
+   "element": "fire"
+  },
+  {
+   "key": "B",
+   "label": "Lightning aura",
+   "element": "lightning"
+  },
+  {
+   "key": "C",
+   "label": "Poison aura",
+   "element": "poison"
+  },
+  {
+   "key": "D",
+   "label": "Plasma aura",
+   "element": "plasma"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day four. This robot was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your robot gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Shadow armour!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "And one of you designed its powers.",
+   "pause": 0.2
+  },
+  {
+   "text": "It can make a shadow copy of itself for ten seconds. The enemy attacks the copy instead.",
+   "perk": 0,
+   "pause": 0.35
+  },
+  {
+   "text": "In shadow mode, it shrugs off the first hit, and every hit after that does half damage.",
+   "perk": 1,
+   "pause": 0.35
+  },
+  {
+   "text": "Tough to hurt now, but it still needs a real power."
+  },
+  {
+   "text": "So you choose its superpower.",
+   "options": true
+  },
+  {
+   "text": "A, Fire aura. B, Lightning aura. C, Poison aura. D, Plasma aura.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "Follow, so you don't miss day five!",
+   "follow": true
+  }
+ ]
+}

@@ -27,6 +27,21 @@
        "from": "18136103995879617"
       }
      ]
+    },
+    "armor": {
+     "element": "shadow",
+     "perks": [
+      {
+       "name": "Shadow Decoy",
+       "text": "It can make a shadow copy of itself for ten seconds. The enemy attacks the copy instead.",
+       "from": "18156916501554136"
+      },
+      {
+       "name": "Shadow Guard",
+       "text": "In shadow mode, it shrugs off the first hit, and every hit after that does half damage.",
+       "from": "18156916501554136"
+      }
+     ]
     }
    },
    "posts": {
@@ -44,7 +59,8 @@
    },
    "picks": {
     "1": "A",
-    "2": "D"
+    "2": "D",
+    "3": "C"
    }
   },
   "youtube": {
@@ -53,6 +69,9 @@
     "weapon": {
      "kind": "hammer",
      "element": "ice"
+    },
+    "armor": {
+     "element": "fire"
     }
    },
    "posts": {
@@ -73,7 +92,8 @@
    "enabled": true,
    "picks": {
     "1": "D",
-    "2": "C"
+    "2": "C",
+    "3": "D"
    },
    "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
