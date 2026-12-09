@@ -14,5 +14,13 @@ A second series in `myth-or-fact/`: a daily facts quiz hosted by the robot. See 
 ## Short names (the owner uses these)
 
 - **fs<N>** = fighter series, day N (e.g. fs4 = Day 4)
-- **ts<N>** = town series, day N (made in the separate "Roblox town videos" session)
+- **ts<N>** = town series, day N (moved into this repo and the "social media reels" session on 9 Dec 2026)
 - **mf<N>** = Myth or Fact, episode N
+
+## YOU build this town
+
+A second 10-day series: a blocky, isometric town where the top comment (Instagram and YouTube pooled) picks what gets built each day.
+
+- `town_render.py`: draws the town and renders the day's video (reuses the voice, music and captions from `render.py`).
+- `town_series.py`: counts votes, tracks the town in `town_state.json`, and writes each day's script and caption.
+- `TOWN_RUNBOOK.md`: the daily steps.
