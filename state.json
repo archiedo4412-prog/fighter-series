@@ -1,5 +1,5 @@
 {
- "day": 4,
+ "day": 5,
  "voice": "am_michael",
  "post_time": "00:05 America/Los_Angeles (right after YouTube's upload limit resets; 7:05pm in Sydney)",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
@@ -61,6 +61,10 @@
     },
     "4": {
      "media_id": "18657590284043842"
+    },
+    "5": {
+     "media_id": "18124253111282392",
+     "url": "https://www.instagram.com/reel/Dgt7W5IN5sD/"
     }
    },
    "picks": {
@@ -110,10 +114,19 @@
     "3": "D",
     "4": "A"
    },
-   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
+   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day.",
+   "pending": {
+    "5": {
+     "video_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos/day5-youtube.mp4",
+     "title": "Day 5/10: YOU build this fighter #Shorts",
+     "description": "Day 5/10 \ud83e\udd4a YOU build this fighter. Every day the TOP COMMENT decides the next upgrade, and on Day 10 it fights Instagram's fighter.\n\nToday: pick its sidekick!\nA Robot drone\nB Fire pup\nC Little ghost\nD Plasma orb\n\nComment A, B, C or D \ud83d\udc47 and add your own idea: the best ones get built in! Most-liked comment wins.\n\nFollow so you don't miss Day 6 \ud83d\udd14\n\n#youdecide #chooseyourfighter #commentdecides #interactive #youtubevsinstagram #animation #fighter",
+     "buffer_asset_id": "6b18f40170b6fd631be31abf",
+     "why": "2026-12-09: Buffer YouTube cap (3/day) and Windsor cap (1/day) both used"
+    }
+   }
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
- "next_post_date": "2026-12-09",
+ "next_post_date": "2026-12-10",
  "date_zone": "Australia/Sydney"
 }
