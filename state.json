@@ -42,6 +42,9 @@
        "from": "18156916501554136"
       }
      ]
+    },
+    "power": {
+     "element": "lightning"
     }
    },
    "posts": {
@@ -63,7 +66,8 @@
    "picks": {
     "1": "A",
     "2": "D",
-    "3": "C"
+    "3": "C",
+    "4": "B"
    }
   },
   "youtube": {
@@ -74,6 +78,9 @@
      "element": "ice"
     },
     "armor": {
+     "element": "fire"
+    },
+    "power": {
      "element": "fire"
     }
    },
@@ -100,7 +107,8 @@
    "picks": {
     "1": "D",
     "2": "C",
-    "3": "D"
+    "3": "D",
+    "4": "A"
    },
    "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }

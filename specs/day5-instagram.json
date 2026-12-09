@@ -1,0 +1,107 @@
+{
+ "day": 5,
+ "platform": "Instagram",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "robot",
+  "weapon": {
+   "kind": "bow",
+   "element": "shadow",
+   "perks": [
+    {
+     "name": "Shadow Strike",
+     "text": "Its arrows hit an enemy's shadow, and the hit lands whenever you choose.",
+     "from": "18510823465097700"
+    },
+    {
+     "name": "Shadow Walk",
+     "text": "It can slip into its own shadow and move through it.",
+     "from": "18510823465097700"
+    },
+    {
+     "name": "Life Drain Blast",
+     "text": "And every tenth arrow explodes, draining the enemy's life force.",
+     "from": "18136103995879617"
+    }
+   ]
+  },
+  "armor": {
+   "element": "shadow",
+   "perks": [
+    {
+     "name": "Shadow Decoy",
+     "text": "It can make a shadow copy of itself for ten seconds. The enemy attacks the copy instead.",
+     "from": "18156916501554136"
+    },
+    {
+     "name": "Shadow Guard",
+     "text": "In shadow mode, it shrugs off the first hit, and every hit after that does half damage.",
+     "from": "18156916501554136"
+    }
+   ]
+  },
+  "power": {
+   "element": "lightning"
+  }
+ },
+ "reveal": {
+  "slot": "power",
+  "label": "Lightning aura"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Robot drone",
+   "element": "steel"
+  },
+  {
+   "key": "B",
+   "label": "Fire pup",
+   "element": "fire"
+  },
+  {
+   "key": "C",
+   "label": "Little ghost",
+   "element": "ice"
+  },
+  {
+   "key": "D",
+   "label": "Plasma orb",
+   "element": "plasma"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day five. This robot was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your robot gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Lightning aura!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "That aura is scary. But every fighter needs backup."
+  },
+  {
+   "text": "So you choose its sidekick.",
+   "options": true
+  },
+  {
+   "text": "A, Robot drone. B, Fire pup. C, Little ghost. D, Plasma orb.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "Follow, so you don't miss day six!",
+   "follow": true
+  }
+ ]
+}
