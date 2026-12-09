@@ -105,6 +105,11 @@
     "4": {
      "video_id": "r0VAoJcTZuA",
      "url": "https://www.youtube.com/watch?v=r0VAoJcTZuA"
+    },
+    "5": {
+     "video_id": "xYOG1S7umm8",
+     "url": "https://www.youtube.com/watch?v=xYOG1S7umm8",
+     "via": "windsor (Buffer cap reached)"
     }
    },
    "enabled": true,
@@ -114,16 +119,7 @@
     "3": "D",
     "4": "A"
    },
-   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day.",
-   "pending": {
-    "5": {
-     "video_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos/day5-youtube.mp4",
-     "title": "Day 5/10: YOU build this fighter #Shorts",
-     "description": "Day 5/10 \ud83e\udd4a YOU build this fighter. Every day the TOP COMMENT decides the next upgrade, and on Day 10 it fights Instagram's fighter.\n\nToday: pick its sidekick!\nA Robot drone\nB Fire pup\nC Little ghost\nD Plasma orb\n\nComment A, B, C or D \ud83d\udc47 and add your own idea: the best ones get built in! Most-liked comment wins.\n\nFollow so you don't miss Day 6 \ud83d\udd14\n\n#youdecide #chooseyourfighter #commentdecides #interactive #youtubevsinstagram #animation #fighter",
-     "buffer_asset_id": "6b18f40170b6fd631be31abf",
-     "why": "2026-12-09: Buffer YouTube cap (3/day) and Windsor cap (1/day) both used"
-    }
-   }
+   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
