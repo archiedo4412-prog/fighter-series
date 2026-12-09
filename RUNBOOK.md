@@ -82,3 +82,4 @@ Windsor still does Instagram posts, comment reads and replies.
   privacy "public", madeForKids false}. Then `get_post` for externalLink (the YouTube URL) and record the video id.
 - If Buffer fails, fall back to Windsor upload_video once.
 - Short names: fs = fighter series, mf = Myth or Fact, ts = town series, u7 = UNIT 7.
+- Buffer is for YouTube ONLY. Never post to the TikTok (clipziller1221) or Instagram (tufftung6741) channels in Buffer: the owner said to leave them. Instagram posts go through Windsor only.
