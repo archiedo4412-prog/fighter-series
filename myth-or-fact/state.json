@@ -1,5 +1,5 @@
 {
- "next_ep": 4,
+ "next_ep": 5,
  "last_ep": 5,
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/myth-or-fact/videos",
  "posts": {
@@ -17,6 +17,12 @@
    "video_id": "sklXmfP14HY",
    "url": "https://www.youtube.com/watch?v=sklXmfP14HY",
    "date": "2026-12-07"
+  },
+  "4": {
+   "video_id": "yWRpFGsejPM",
+   "url": "https://www.youtube.com/watch?v=yWRpFGsejPM",
+   "date": "2026-12-09",
+   "via": "buffer"
   }
  }
 }

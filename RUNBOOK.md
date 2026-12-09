@@ -71,3 +71,14 @@ The run fires at 00:05 Pacific, right after YouTube's daily upload limit resets 
 - Stop after Day 10 is posted.
 - If posting fails, don't retry blindly. Read the error, fix it once, and tell the owner if it still fails.
 - Never delete posts or comments.
+
+## YouTube uploads go through Buffer (from 9 Dec 2026)
+
+Windsor's trial plan allows only 1 YouTube upload a day, so all YouTube uploads (fs, mf, u7) go through the Buffer connector.
+Windsor still does Instagram posts, comment reads and replies.
+- Buffer organization "My organization" 6af860adb734c24f5ac8a6d3; YouTube channel Clippziller 6af8612062b70b94b02cd3c7.
+- `upload_asset` with the raw GitHub video URL (name it e.g. fs5-youtube.mp4), then `create_post` with schedulingType automatic,
+  mode shareNow, assets [{video:{id}}], text = description, metadata.youtube {type "short", title, categoryId "22" (or "1" for u7),
+  privacy "public", madeForKids false}. Then `get_post` for externalLink (the YouTube URL) and record the video id.
+- If Buffer fails, fall back to Windsor upload_video once.
+- Short names: fs = fighter series, mf = Myth or Fact, ts = town series, u7 = UNIT 7.
