@@ -1,4 +1,6 @@
-# Daily run: "YOU build this town"
+# Daily run: "YOU build this town" (ts)
+
+Moved into the main branch and the "social media reels" session on 9 Dec 2026. Each day responds to the previous day's comments (ts3 uses the votes on ts2, and so on).
 
 A 10-day series. It's one blocky town, built by Instagram and YouTube together: votes from both platforms are pooled, and the same video goes to both.
 Each day reveals yesterday's pick and asks the next question:
@@ -42,8 +44,8 @@ To check what the town looks like without rendering a video: `python3 town_rende
 
 Commit `videos/` and push. The link is `<video_base_url>/town-day<N>.mp4` (check that it answers 200; `video_base_url_alt` is the fallback).
 
-- Instagram: `create_video_post` with the caption from `python3 town_series.py caption instagram`, `share_to_feed: true`.
-- YouTube: `upload_video`, `privacy_status: public`, `made_for_kids: false`, title `Day N/10: YOU build this town #Shorts`, and the description from `python3 town_series.py caption youtube`.
+- Instagram: not used so far (ts1 and ts2 went to YouTube only). Only post ts to Instagram (via Windsor) if the owner asks.
+- YouTube: through Buffer (see RUNBOOK.md, "YouTube uploads go through Buffer"), privacy public, not made for kids, title `Day N/10: YOU build this town #Shorts`, and the description from `python3 town_series.py caption youtube`.
 
 Record `media_id` and `video_id` under `posts[N]`, set `day = N` and `next_post_date` to tomorrow, then commit and push.
 
