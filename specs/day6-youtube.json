@@ -1,0 +1,82 @@
+{
+ "day": 6,
+ "platform": "YouTube",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "wizard",
+  "weapon": {
+   "kind": "hammer",
+   "element": "ice"
+  },
+  "armor": {
+   "element": "fire"
+  },
+  "power": {
+   "element": "fire"
+  },
+  "sidekick": {
+   "kind": "orb",
+   "element": "plasma"
+  }
+ },
+ "reveal": {
+  "slot": "sidekick",
+  "label": "Plasma orb"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Crimson",
+   "element": "fire"
+  },
+  {
+   "key": "B",
+   "label": "Toxic green",
+   "element": "poison"
+  },
+  {
+   "key": "C",
+   "label": "Royal gold",
+   "element": "gold"
+  },
+  {
+   "key": "D",
+   "label": "Ice blue",
+   "element": "ice"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day six. This wizard was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your wizard gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Plasma orb!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "Two against one. Now let's make it look the part."
+  },
+  {
+   "text": "So you choose its colour.",
+   "options": true
+  },
+  {
+   "text": "A, Crimson. B, Toxic green. C, Royal gold. D, Ice blue.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "Follow, so you don't miss day seven!",
+   "follow": true
+  }
+ ]
+}

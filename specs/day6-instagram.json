@@ -1,0 +1,142 @@
+{
+ "day": 6,
+ "platform": "Instagram",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "robot",
+  "weapon": {
+   "kind": "bow",
+   "element": "shadow",
+   "perks": [
+    {
+     "name": "Shadow Strike",
+     "text": "Its arrows hit an enemy's shadow, and the hit lands whenever you choose.",
+     "from": "18510823465097700"
+    },
+    {
+     "name": "Shadow Walk",
+     "text": "It can slip into its own shadow and move through it.",
+     "from": "18510823465097700"
+    },
+    {
+     "name": "Life Drain Blast",
+     "text": "And every tenth arrow explodes, draining the enemy's life force.",
+     "from": "18136103995879617"
+    }
+   ]
+  },
+  "armor": {
+   "element": "shadow",
+   "perks": [
+    {
+     "name": "Shadow Decoy",
+     "text": "It can make a shadow copy of itself for ten seconds. The enemy attacks the copy instead.",
+     "from": "18156916501554136"
+    },
+    {
+     "name": "Shadow Guard",
+     "text": "In shadow mode, it shrugs off the first hit, and every hit after that does half damage.",
+     "from": "18156916501554136"
+    }
+   ]
+  },
+  "power": {
+   "element": "lightning"
+  },
+  "sidekick": {
+   "kind": "orb",
+   "element": "plasma",
+   "perks": [
+    {
+     "name": "Future Sight",
+     "text": "It sees every attack coming, before it happens.",
+     "from": "17915157603305660"
+    },
+    {
+     "name": "Unbreakable",
+     "text": "And nothing can crack it. Not even a direct hit.",
+     "from": "17915157603305660"
+    }
+   ]
+  }
+ },
+ "reveal": {
+  "slot": "sidekick",
+  "label": "Plasma orb"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Crimson",
+   "element": "fire"
+  },
+  {
+   "key": "B",
+   "label": "Toxic green",
+   "element": "poison"
+  },
+  {
+   "key": "C",
+   "label": "Royal gold",
+   "element": "gold"
+  },
+  {
+   "key": "D",
+   "label": "Ice blue",
+   "element": "ice"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day six. This robot was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your robot gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Plasma orb!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "And one of you designed its powers.",
+   "pause": 0.2
+  },
+  {
+   "text": "It sees every attack coming, before it happens.",
+   "perk": 0,
+   "pause": 0.35
+  },
+  {
+   "text": "And nothing can crack it. Not even a direct hit.",
+   "perk": 1,
+   "pause": 0.35
+  },
+  {
+   "text": "Two against one. Now let's make it look the part."
+  },
+  {
+   "text": "So you choose its colour.",
+   "options": true
+  },
+  {
+   "text": "A, Crimson. B, Toxic green. C, Royal gold. D, Ice blue.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "And one of you asked for this. Plasma orb gives its owner +100 to every stat. Should we add this as well? Comment yes or no!",
+   "idea": "Plasma orb gives its owner +100 to every stat",
+   "pause": 0.3
+  },
+  {
+   "text": "Follow, so you don't miss day seven!",
+   "follow": true
+  }
+ ]
+}

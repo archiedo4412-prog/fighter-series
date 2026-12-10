@@ -45,6 +45,22 @@
     },
     "power": {
      "element": "lightning"
+    },
+    "sidekick": {
+     "kind": "orb",
+     "element": "plasma",
+     "perks": [
+      {
+       "name": "Future Sight",
+       "text": "It sees every attack coming, before it happens.",
+       "from": "17915157603305660"
+      },
+      {
+       "name": "Unbreakable",
+       "text": "And nothing can crack it. Not even a direct hit.",
+       "from": "17915157603305660"
+      }
+     ]
     }
    },
    "posts": {
@@ -71,7 +87,13 @@
     "1": "A",
     "2": "D",
     "3": "C",
-    "4": "B"
+    "4": "B",
+    "5": "D"
+   },
+   "asked_idea": {
+    "text": "Plasma orb gives its owner +100 to every stat",
+    "comment_id": "17915157603305660",
+    "day": 6
    }
   },
   "youtube": {
@@ -86,6 +108,10 @@
     },
     "power": {
      "element": "fire"
+    },
+    "sidekick": {
+     "kind": "orb",
+     "element": "plasma"
     }
    },
    "posts": {
@@ -117,7 +143,8 @@
     "1": "D",
     "2": "C",
     "3": "D",
-    "4": "A"
+    "4": "A",
+    "5": "D"
    },
    "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
