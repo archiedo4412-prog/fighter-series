@@ -1,5 +1,5 @@
 {
- "day": 5,
+ "day": 6,
  "voice": "am_michael",
  "post_time": "00:05 America/Los_Angeles (right after YouTube's upload limit resets; 7:05pm in Sydney)",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
@@ -81,6 +81,9 @@
     "5": {
      "media_id": "18124253111282392",
      "url": "https://www.instagram.com/reel/Dgt7W5IN5sD/"
+    },
+    "6": {
+     "media_id": "18502068580128350"
     }
    },
    "picks": {
@@ -136,6 +139,11 @@
      "video_id": "xYOG1S7umm8",
      "url": "https://www.youtube.com/watch?v=xYOG1S7umm8",
      "via": "windsor (Buffer cap reached)"
+    },
+    "6": {
+     "video_id": "Mmj3BHmvTbM",
+     "url": "https://www.youtube.com/watch?v=Mmj3BHmvTbM",
+     "via": "buffer"
     }
    },
    "enabled": true,
@@ -150,6 +158,6 @@
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
- "next_post_date": "2026-12-10",
+ "next_post_date": "2026-12-11",
  "date_zone": "Australia/Sydney"
 }
