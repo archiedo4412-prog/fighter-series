@@ -1,0 +1,64 @@
+{
+ "day": 3,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza",
+  "rescue": "hero"
+ },
+ "reveal": {
+  "slot": "rescue",
+  "label": "Superhero HQ"
+ },
+ "next_slot": "fun",
+ "options": [
+  {
+   "key": "A",
+   "label": "Skate park",
+   "color": "#b8bcc8"
+  },
+  {
+   "key": "B",
+   "label": "Water park",
+   "color": "#2fb7ff"
+  },
+  {
+   "key": "C",
+   "label": "Arcade",
+   "color": "#ff4fa3"
+  },
+  {
+   "key": "D",
+   "label": "Haunted house",
+   "color": "#8a4dff"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day three of ten."
+  },
+  {
+   "text": "You voted, and the town is protected by...",
+   "pause": 0.7
+  },
+  {
+   "text": "Superhero HQ!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "Safe, yes. But this town is boring. It needs somewhere fun."
+  },
+  {
+   "text": "So you choose its fun place.",
+   "options": true
+  },
+  {
+   "text": "A, Skate park. B, Water park. C, Arcade. D, Haunted house.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day four drops tomorrow."
+  }
+ ]
+}
