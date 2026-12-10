@@ -1,7 +1,7 @@
 {
  "series": "UNIT 7",
  "platform": "youtube",
- "next_ep": 2,
+ "next_ep": 3,
  "last_ep": 5,
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/unit7/videos",
  "posts": {
@@ -9,6 +9,12 @@
    "video_id": "uxvY2o0zASo",
    "url": "https://www.youtube.com/watch?v=uxvY2o0zASo",
    "date": "2026-12-09",
+   "via": "buffer"
+  },
+  "2": {
+   "video_id": "VKKi3M5IV68",
+   "url": "https://www.youtube.com/watch?v=VKKi3M5IV68",
+   "date": "2026-12-10",
    "via": "buffer"
   }
  }
