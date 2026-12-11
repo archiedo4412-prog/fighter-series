@@ -1,0 +1,155 @@
+{
+ "day": 7,
+ "platform": "Instagram",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "robot",
+  "weapon": {
+   "kind": "bow",
+   "element": "shadow",
+   "perks": [
+    {
+     "name": "Shadow Strike",
+     "text": "Its arrows hit an enemy's shadow, and the hit lands whenever you choose.",
+     "from": "18510823465097700"
+    },
+    {
+     "name": "Shadow Walk",
+     "text": "It can slip into its own shadow and move through it.",
+     "from": "18510823465097700"
+    },
+    {
+     "name": "Life Drain Blast",
+     "text": "And every tenth arrow explodes, draining the enemy's life force.",
+     "from": "18136103995879617"
+    }
+   ]
+  },
+  "armor": {
+   "element": "shadow",
+   "perks": [
+    {
+     "name": "Shadow Decoy",
+     "text": "It can make a shadow copy of itself for ten seconds. The enemy attacks the copy instead.",
+     "from": "18156916501554136"
+    },
+    {
+     "name": "Shadow Guard",
+     "text": "In shadow mode, it shrugs off the first hit, and every hit after that does half damage.",
+     "from": "18156916501554136"
+    }
+   ]
+  },
+  "power": {
+   "element": "lightning"
+  },
+  "sidekick": {
+   "kind": "orb",
+   "element": "plasma",
+   "perks": [
+    {
+     "name": "Future Sight",
+     "text": "It sees every attack coming, before it happens.",
+     "from": "17915157603305660"
+    },
+    {
+     "name": "Unbreakable",
+     "text": "And nothing can crack it. Not even a direct hit.",
+     "from": "17915157603305660"
+    }
+   ]
+  },
+  "color": "#8fe3ff"
+ },
+ "reveal": {
+  "slot": "color",
+  "label": "Ice blue"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Meteor Smash",
+   "element": "fire"
+  },
+  {
+   "key": "B",
+   "label": "Thunder Spin",
+   "element": "lightning"
+  },
+  {
+   "key": "C",
+   "label": "Shadow Clone",
+   "element": "shadow"
+  },
+  {
+   "key": "D",
+   "label": "Dragon Breath",
+   "element": "poison"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day seven. This robot was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your robot gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Ice blue!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "And you added two powers.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its ice blue coat makes it immune to cold and ice attacks.",
+   "perk": 0,
+   "pause": 0.35
+  },
+  {
+   "text": "And you said yes! The Plasma orb now gives it plus one hundred to every stat.",
+   "perk": 1,
+   "pause": 0.35
+  },
+  {
+   "text": "Looking dangerous. But how does it finish a fight?"
+  },
+  {
+   "text": "So you choose its finishing move.",
+   "options": true
+  },
+  {
+   "text": "A, Meteor Smash. B, Thunder Spin. C, Shadow Clone. D, Dragon Breath.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "And one of you asked for this. 100 tiny plasma orbs circling the robot. Should we add this as well? Comment yes or no!",
+   "idea": "100 tiny plasma orbs circling the robot",
+   "pause": 0.3
+  },
+  {
+   "text": "Follow, so you don't miss day eight!",
+   "follow": true
+  }
+ ],
+ "perks": [
+  {
+   "name": "Frost Proof",
+   "text": "Its ice blue coat makes it immune to cold and ice attacks.",
+   "from": "17950516605362385"
+  },
+  {
+   "name": "Orb Boost",
+   "text": "And you said yes! The Plasma orb now gives it plus one hundred to every stat.",
+   "from": "17915157603305660"
+  }
+ ]
+}

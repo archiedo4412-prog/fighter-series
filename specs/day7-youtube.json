@@ -1,0 +1,83 @@
+{
+ "day": 7,
+ "platform": "YouTube",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "wizard",
+  "weapon": {
+   "kind": "hammer",
+   "element": "ice"
+  },
+  "armor": {
+   "element": "fire"
+  },
+  "power": {
+   "element": "fire"
+  },
+  "sidekick": {
+   "kind": "orb",
+   "element": "plasma"
+  },
+  "color": "#7dff4a"
+ },
+ "reveal": {
+  "slot": "color",
+  "label": "Toxic green"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Meteor Smash",
+   "element": "fire"
+  },
+  {
+   "key": "B",
+   "label": "Thunder Spin",
+   "element": "lightning"
+  },
+  {
+   "key": "C",
+   "label": "Shadow Clone",
+   "element": "shadow"
+  },
+  {
+   "key": "D",
+   "label": "Dragon Breath",
+   "element": "poison"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day seven. This wizard was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your wizard gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Toxic green!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "Looking dangerous. But how does it finish a fight?"
+  },
+  {
+   "text": "So you choose its finishing move.",
+   "options": true
+  },
+  {
+   "text": "A, Meteor Smash. B, Thunder Spin. C, Shadow Clone. D, Dragon Breath.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "Follow, so you don't miss day eight!",
+   "follow": true
+  }
+ ]
+}

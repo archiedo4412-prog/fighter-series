@@ -61,7 +61,20 @@
        "from": "17915157603305660"
       }
      ]
-    }
+    },
+    "color": "#8fe3ff",
+    "color_perks": [
+     {
+      "name": "Frost Proof",
+      "text": "Its ice blue coat makes it immune to cold and ice attacks.",
+      "from": "17950516605362385"
+     },
+     {
+      "name": "Orb Boost",
+      "text": "And you said yes! The Plasma orb now gives it plus one hundred to every stat.",
+      "from": "17915157603305660"
+     }
+    ]
    },
    "posts": {
     "1": {
@@ -92,12 +105,13 @@
     "2": "D",
     "3": "C",
     "4": "B",
-    "5": "D"
+    "5": "D",
+    "6": "D"
    },
    "asked_idea": {
-    "text": "Plasma orb gives its owner +100 to every stat",
-    "comment_id": "17915157603305660",
-    "day": 6
+    "text": "100 tiny plasma orbs circling the robot",
+    "comment_id": "18111825419209554",
+    "day": 7
    }
   },
   "youtube": {
@@ -116,7 +130,8 @@
     "sidekick": {
      "kind": "orb",
      "element": "plasma"
-    }
+    },
+    "color": "#7dff4a"
    },
    "posts": {
     "1": {
@@ -153,7 +168,8 @@
     "2": "C",
     "3": "D",
     "4": "A",
-    "5": "D"
+    "5": "D",
+    "6": "B"
    },
    "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
