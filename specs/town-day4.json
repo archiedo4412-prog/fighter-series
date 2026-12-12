@@ -1,0 +1,65 @@
+{
+ "day": 4,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza",
+  "rescue": "hero",
+  "fun": "waterpark"
+ },
+ "reveal": {
+  "slot": "fun",
+  "label": "Water park"
+ },
+ "next_slot": "travel",
+ "options": [
+  {
+   "key": "A",
+   "label": "Train station",
+   "color": "#2f6f4f"
+  },
+  {
+   "key": "B",
+   "label": "Helipad",
+   "color": "#f5c518"
+  },
+  {
+   "key": "C",
+   "label": "Boat dock",
+   "color": "#2fa8ff"
+  },
+  {
+   "key": "D",
+   "label": "Race track",
+   "color": "#5fd35a"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day four of ten."
+  },
+  {
+   "text": "You voted, and for fun, the town gets...",
+   "pause": 0.7
+  },
+  {
+   "text": "Water park!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "Everyone wants to visit now. But how do they get here?"
+  },
+  {
+   "text": "So you choose its way to travel.",
+   "options": true
+  },
+  {
+   "text": "A, Train station. B, Helipad. C, Boat dock. D, Race track.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day five drops tomorrow."
+  }
+ ]
+}
