@@ -74,6 +74,24 @@
       "text": "And you said yes! The Plasma orb now gives it plus one hundred to every stat.",
       "from": "17915157603305660"
      }
+    ],
+    "move": "Shadow Clone",
+    "move_perks": [
+     {
+      "name": "Clone Army",
+      "text": "It makes one hundred shadow clones that fire arrows from every angle.",
+      "from": "17870376246679731"
+     },
+     {
+      "name": "Sneak Shot",
+      "text": "Then the real one sneaks up and lands the final arrow.",
+      "from": "17870376246679731"
+     },
+     {
+      "name": "Orb Swarm",
+      "text": "And you said yes! One hundred tiny plasma orbs now circle it.",
+      "from": "18111825419209554"
+     }
     ]
    },
    "posts": {
@@ -109,12 +127,13 @@
     "3": "C",
     "4": "B",
     "5": "D",
-    "6": "D"
+    "6": "D",
+    "7": "C"
    },
    "asked_idea": {
-    "text": "100 tiny plasma orbs circling the robot",
-    "comment_id": "18111825419209554",
-    "day": 7
+    "text": "Add Meteor Smash too, with meteors of any size",
+    "comment_id": "18138819811736316",
+    "day": 8
    }
   },
   "youtube": {
@@ -134,7 +153,8 @@
      "kind": "orb",
      "element": "plasma"
     },
-    "color": "#7dff4a"
+    "color": "#7dff4a",
+    "move": "Meteor Smash"
    },
    "posts": {
     "1": {
@@ -177,7 +197,8 @@
     "3": "D",
     "4": "A",
     "5": "D",
-    "6": "B"
+    "6": "B",
+    "7": "A"
    },
    "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }

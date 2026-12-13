@@ -1,0 +1,84 @@
+{
+ "day": 8,
+ "platform": "YouTube",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "wizard",
+  "weapon": {
+   "kind": "hammer",
+   "element": "ice"
+  },
+  "armor": {
+   "element": "fire"
+  },
+  "power": {
+   "element": "fire"
+  },
+  "sidekick": {
+   "kind": "orb",
+   "element": "plasma"
+  },
+  "color": "#7dff4a",
+  "move": "Meteor Smash"
+ },
+ "reveal": {
+  "slot": "move",
+  "label": "Meteor Smash"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "You can't stop me!",
+   "element": "fire"
+  },
+  {
+   "key": "B",
+   "label": "Feel the power!",
+   "element": "lightning"
+  },
+  {
+   "key": "C",
+   "label": "Game over!",
+   "element": "shadow"
+  },
+  {
+   "key": "D",
+   "label": "Bow down!",
+   "element": "gold"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day eight. This wizard was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your wizard gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Meteor Smash!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "That finisher is brutal. Now it needs something to shout."
+  },
+  {
+   "text": "So you choose its battle cry.",
+   "options": true
+  },
+  {
+   "text": "A, You can't stop me!. B, Feel the power!. C, Game over!. D, Bow down!.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "Follow, so you don't miss day nine!",
+   "follow": true
+  }
+ ]
+}
