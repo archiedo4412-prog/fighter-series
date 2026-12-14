@@ -1,0 +1,66 @@
+{
+ "day": 5,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza",
+  "rescue": "hero",
+  "fun": "waterpark",
+  "travel": "train"
+ },
+ "reveal": {
+  "slot": "travel",
+  "label": "Train station"
+ },
+ "next_slot": "home",
+ "options": [
+  {
+   "key": "A",
+   "label": "Mansion",
+   "color": "#264d8c"
+  },
+  {
+   "key": "B",
+   "label": "Treehouse",
+   "color": "#2fb34a"
+  },
+  {
+   "key": "C",
+   "label": "Castle",
+   "color": "#a7adbf"
+  },
+  {
+   "key": "D",
+   "label": "Skyscraper",
+   "color": "#4aa3df"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day five of ten."
+  },
+  {
+   "text": "You voted, and to get around, the town gets...",
+   "pause": 0.7
+  },
+  {
+   "text": "Train station!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "Visitors are pouring in. And the mayor still lives on the street."
+  },
+  {
+   "text": "So you choose its mayor's house.",
+   "options": true
+  },
+  {
+   "text": "A, Mansion. B, Treehouse. C, Castle. D, Skyscraper.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day six drops tomorrow."
+  }
+ ]
+}

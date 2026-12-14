@@ -6,7 +6,8 @@
  "town": {
   "shop": "pizza",
   "rescue": "hero",
-  "fun": "waterpark"
+  "fun": "waterpark",
+  "travel": "train"
  },
  "posts": {
   "1": {
@@ -41,7 +42,8 @@
  "picks": {
   "1": "A",
   "2": "D",
-  "3": "B"
+  "3": "B",
+  "4": "A"
  },
  "date_zone": "Australia/Adelaide"
 }
