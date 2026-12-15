@@ -92,6 +92,14 @@
       "text": "And you said yes! One hundred tiny plasma orbs now circle it.",
       "from": "18111825419209554"
      }
+    ],
+    "cry": "You can't stop me!",
+    "cry_perks": [
+     {
+      "name": "Meteor Smash",
+      "text": "And nobody said no, so it gets Meteor Smash too, with meteors of any size!",
+      "from": "18138819811736316"
+     }
     ]
    },
    "posts": {
@@ -131,12 +139,8 @@
     "4": "B",
     "5": "D",
     "6": "D",
-    "7": "C"
-   },
-   "asked_idea": {
-    "text": "Add Meteor Smash too, with meteors of any size",
-    "comment_id": "18138819811736316",
-    "day": 8
+    "7": "C",
+    "8": "A"
    }
   },
   "youtube": {
@@ -157,7 +161,8 @@
      "element": "plasma"
     },
     "color": "#7dff4a",
-    "move": "Meteor Smash"
+    "move": "Meteor Smash",
+    "cry": "Feel the power!"
    },
    "posts": {
     "1": {
@@ -206,9 +211,15 @@
     "4": "A",
     "5": "D",
     "6": "B",
-    "7": "A"
+    "7": "A",
+    "8": "B"
    },
-   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
+   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day.",
+   "asked_idea": {
+    "text": "Battle cry: You think you can get past me without a fight?",
+    "comment_id": "Ugx78v87BOvkapGdx9R4AaABAg",
+    "day": 9
+   }
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",

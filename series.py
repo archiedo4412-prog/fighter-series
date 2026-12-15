@@ -87,7 +87,7 @@ def make_spec(platform, key, idea=None):
     elif slot == "name":
         segs += [{"text": "You voted, and your fighter's name is...", "pause": .7}, {"text": f"{label}!", "reveal": True, "pause": .4}]
     else:
-        segs += [{"text": f"You voted, and your {noun} gets...", "pause": .6}, {"text": f"{label}!", "reveal": True, "pause": .4}]
+        segs += [{"text": f"You voted, and your {noun} gets...", "pause": .6}, {"text": label if label.endswith("!") else f"{label}!", "reveal": True, "pause": .4}]
     if day <= 9:
         segs.append({"text": BRIDGE[slot].format(noun=noun, rival=rival)})
         nslot, thing, nopts = MENU[day]

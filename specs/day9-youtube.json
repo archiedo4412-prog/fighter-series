@@ -1,0 +1,90 @@
+{
+ "day": 9,
+ "platform": "YouTube",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "fighter": {
+  "base": "wizard",
+  "weapon": {
+   "kind": "hammer",
+   "element": "ice"
+  },
+  "armor": {
+   "element": "fire"
+  },
+  "power": {
+   "element": "fire"
+  },
+  "sidekick": {
+   "kind": "orb",
+   "element": "plasma"
+  },
+  "color": "#7dff4a",
+  "move": "Meteor Smash",
+  "cry": "Feel the power!"
+ },
+ "reveal": {
+  "slot": "cry",
+  "label": "Feel the power!"
+ },
+ "options": [
+  {
+   "key": "A",
+   "label": "Blaze",
+   "element": "fire"
+  },
+  {
+   "key": "B",
+   "label": "Vortex",
+   "element": "lightning"
+  },
+  {
+   "key": "C",
+   "label": "Phantom",
+   "element": "shadow"
+  },
+  {
+   "key": "D",
+   "label": "Titan",
+   "element": "gold"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day nine. This wizard was built by you.",
+   "hook": true
+  },
+  {
+   "text": "You voted, and your wizard gets...",
+   "pause": 0.6
+  },
+  {
+   "text": "Feel the power!",
+   "reveal": true,
+   "pause": 0.4
+  },
+  {
+   "text": "Instagram's fighter just heard that. Only one thing left: a name."
+  },
+  {
+   "text": "So you choose its name.",
+   "options": true
+  },
+  {
+   "text": "A, Blaze. B, Vortex. C, Phantom. D, Titan.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D, and add your own idea for it. The most liked comment wins."
+  },
+  {
+   "text": "And one of you asked for this. Battle cry: You think you can get past me without a fight?. Should we add this as well? Comment yes or no!",
+   "idea": "Battle cry: You think you can get past me without a fight?",
+   "pause": 0.3
+  },
+  {
+   "text": "Follow, so you don't miss the big fight tomorrow!",
+   "follow": true
+  }
+ ]
+}
