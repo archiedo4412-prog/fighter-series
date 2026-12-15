@@ -1,5 +1,5 @@
 {
- "day": 5,
+ "day": 6,
  "voice": "am_michael",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
@@ -44,9 +44,16 @@
     "url": "https://www.youtube.com/watch?v=ulw-vk3MeT0",
     "via": "buffer"
    }
+  },
+  "6": {
+   "youtube": {
+    "video_id": "LFCOERXl-94",
+    "url": "https://www.youtube.com/watch?v=LFCOERXl-94",
+    "via": "buffer"
+   }
   }
  },
- "next_post_date": "2026-12-15",
+ "next_post_date": "2026-12-16",
  "picks": {
   "1": "A",
   "2": "D",
