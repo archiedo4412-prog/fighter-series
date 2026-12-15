@@ -204,6 +204,11 @@
      "video_id": "D1IEPGre4vk",
      "url": "https://www.youtube.com/watch?v=D1IEPGre4vk",
      "via": "buffer"
+    },
+    "9": {
+     "video_id": "Mxh1AgoVyZE",
+     "url": "https://www.youtube.com/watch?v=Mxh1AgoVyZE",
+     "via": "windsor"
     }
    },
    "enabled": true,
@@ -222,14 +227,6 @@
     "text": "Battle cry: You think you can get past me without a fight?",
     "comment_id": "Ugx78v87BOvkapGdx9R4AaABAg",
     "day": 9
-   },
-   "pending": {
-    "9": {
-     "video_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos/day9-youtube.mp4",
-     "title": "Day 9/10: YOU build this fighter #Shorts",
-     "description": "Day 9/10 \ud83e\udd4a YOU build this fighter. Every day the TOP COMMENT decides the next upgrade, and TOMORROW it fights Instagram's fighter!\n\nBattle cry: \"Feel the power!\" \ud83d\udce3\n\nToday: pick its NAME!\nA Blaze\nB Vortex\nC Phantom\nD Titan\n\nComment A, B, C or D \ud83d\udc47 Most-liked comment wins.\n\nFollow so you don't miss the FINAL FIGHT tomorrow \ud83d\udd14\n\n#youdecide #chooseyourfighter #commentdecides #interactive #youtubevsinstagram #animation #fighter",
-     "why": "2026-12-15: Buffer daily limit"
-    }
    }
   }
  },
