@@ -1,0 +1,67 @@
+{
+ "day": 6,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza",
+  "rescue": "hero",
+  "fun": "waterpark",
+  "travel": "train",
+  "home": "skyscraper"
+ },
+ "reveal": {
+  "slot": "home",
+  "label": "Skyscraper"
+ },
+ "next_slot": "theme",
+ "options": [
+  {
+   "key": "A",
+   "label": "Snow town",
+   "color": "#eef6ff"
+  },
+  {
+   "key": "B",
+   "label": "Beach town",
+   "color": "#ffe08a"
+  },
+  {
+   "key": "C",
+   "label": "Neon city",
+   "color": "#ff4fa3"
+  },
+  {
+   "key": "D",
+   "label": "Candy land",
+   "color": "#ff9fd2"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day six of ten."
+  },
+  {
+   "text": "You voted, and the mayor moves into...",
+   "pause": 0.7
+  },
+  {
+   "text": "Skyscraper!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "The mayor is happy. Now let's change how the whole town looks."
+  },
+  {
+   "text": "So you choose its look.",
+   "options": true
+  },
+  {
+   "text": "A, Snow town. B, Beach town. C, Neon city. D, Candy land.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day seven drops tomorrow."
+  }
+ ]
+}
