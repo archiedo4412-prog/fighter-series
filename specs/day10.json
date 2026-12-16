@@ -1,0 +1,175 @@
+{
+ "fight": true,
+ "day": 10,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "seed": 10,
+ "fighters": [
+  {
+   "label": "Instagram's Vortex Phantom",
+   "fighter": {
+    "base": "robot",
+    "weapon": {
+     "kind": "bow",
+     "element": "shadow",
+     "perks": [
+      {
+       "name": "Shadow Strike",
+       "text": "Its arrows hit an enemy's shadow, and the hit lands whenever you choose.",
+       "from": "18510823465097700"
+      },
+      {
+       "name": "Shadow Walk",
+       "text": "It can slip into its own shadow and move through it.",
+       "from": "18510823465097700"
+      },
+      {
+       "name": "Life Drain Blast",
+       "text": "And every tenth arrow explodes, draining the enemy's life force.",
+       "from": "18136103995879617"
+      }
+     ]
+    },
+    "armor": {
+     "element": "shadow",
+     "perks": [
+      {
+       "name": "Shadow Decoy",
+       "text": "It can make a shadow copy of itself for ten seconds. The enemy attacks the copy instead.",
+       "from": "18156916501554136"
+      },
+      {
+       "name": "Shadow Guard",
+       "text": "In shadow mode, it shrugs off the first hit, and every hit after that does half damage.",
+       "from": "18156916501554136"
+      }
+     ]
+    },
+    "power": {
+     "element": "lightning"
+    },
+    "sidekick": {
+     "kind": "orb",
+     "element": "plasma",
+     "perks": [
+      {
+       "name": "Future Sight",
+       "text": "It sees every attack coming, before it happens.",
+       "from": "17915157603305660"
+      },
+      {
+       "name": "Unbreakable",
+       "text": "And nothing can crack it. Not even a direct hit.",
+       "from": "17915157603305660"
+      }
+     ]
+    },
+    "color": "#8fe3ff",
+    "color_perks": [
+     {
+      "name": "Frost Proof",
+      "text": "Its ice blue coat makes it immune to cold and ice attacks.",
+      "from": "17950516605362385"
+     },
+     {
+      "name": "Orb Boost",
+      "text": "And you said yes! The Plasma orb now gives it plus one hundred to every stat.",
+      "from": "17915157603305660"
+     }
+    ],
+    "move": "Shadow Clone",
+    "move_perks": [
+     {
+      "name": "Clone Army",
+      "text": "It makes one hundred shadow clones that fire arrows from every angle.",
+      "from": "17870376246679731"
+     },
+     {
+      "name": "Sneak Shot",
+      "text": "Then the real one sneaks up and lands the final arrow.",
+      "from": "17870376246679731"
+     },
+     {
+      "name": "Orb Swarm",
+      "text": "And you said yes! One hundred tiny plasma orbs now circle it.",
+      "from": "18111825419209554"
+     }
+    ],
+    "cry": "You can't stop me!",
+    "cry_perks": [
+     {
+      "name": "Meteor Smash",
+      "text": "And nobody said no, so it gets Meteor Smash too, with meteors of any size!",
+      "from": "18138819811736316"
+     }
+    ],
+    "name": "Vortex Phantom",
+    "name_from": [
+     "18062569673803694",
+     "18013308047783681",
+     "17870415660693723"
+    ]
+   }
+  },
+  {
+   "label": "YouTube's Vortex",
+   "fighter": {
+    "base": "wizard",
+    "weapon": {
+     "kind": "hammer",
+     "element": "ice"
+    },
+    "armor": {
+     "element": "fire"
+    },
+    "power": {
+     "element": "fire"
+    },
+    "sidekick": {
+     "kind": "orb",
+     "element": "plasma"
+    },
+    "color": "#7dff4a",
+    "move": "Meteor Smash",
+    "cry": "Feel the power!",
+    "name": "Vortex",
+    "cry_perks": [
+     {
+      "name": "Second Battle Cry",
+      "text": "You think you can get past me without a fight?",
+      "from": "Ugx78v87BOvkapGdx9R4AaABAg"
+     }
+    ]
+   }
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day ten. The final fight."
+  },
+  {
+   "text": "Instagram, you asked to merge Vortex and Phantom. So we did! Meet Vortex Phantom.",
+   "pause": 0.3
+  },
+  {
+   "text": "YouTube, you picked Vortex, and you said yes to a second battle cry: You think you can get past me without a fight?",
+   "pause": 0.3
+  },
+  {
+   "text": "Instagram's Vortex Phantom, versus YouTube's Vortex.",
+   "pause": 0.4
+  },
+  {
+   "text": "Ten days of your votes, all for this. Fight!",
+   "fight": true,
+   "pause": 5.1
+  },
+  {
+   "text": "And the winner is... YouTube's Vortex!",
+   "winner": true
+  },
+  {
+   "text": "Thank you for building it with us. Comment what we should build next!"
+  }
+ ]
+}

@@ -100,6 +100,12 @@
       "text": "And nobody said no, so it gets Meteor Smash too, with meteors of any size!",
       "from": "18138819811736316"
      }
+    ],
+    "name": "Vortex Phantom",
+    "name_from": [
+     "18062569673803694",
+     "18013308047783681",
+     "17870415660693723"
     ]
    },
    "posts": {
@@ -165,7 +171,15 @@
     },
     "color": "#7dff4a",
     "move": "Meteor Smash",
-    "cry": "Feel the power!"
+    "cry": "Feel the power!",
+    "name": "Vortex",
+    "cry_perks": [
+     {
+      "name": "Second Battle Cry",
+      "text": "You think you can get past me without a fight?",
+      "from": "Ugx78v87BOvkapGdx9R4AaABAg"
+     }
+    ]
    },
    "posts": {
     "1": {
@@ -222,12 +236,7 @@
     "7": "A",
     "8": "B"
    },
-   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day.",
-   "asked_idea": {
-    "text": "Battle cry: You think you can get past me without a fight?",
-    "comment_id": "Ugx78v87BOvkapGdx9R4AaABAg",
-    "day": 9
-   }
+   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
