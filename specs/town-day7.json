@@ -1,0 +1,68 @@
+{
+ "day": 7,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza",
+  "rescue": "hero",
+  "fun": "waterpark",
+  "travel": "train",
+  "home": "skyscraper",
+  "theme": "neon"
+ },
+ "reveal": {
+  "slot": "theme",
+  "label": "Neon city"
+ },
+ "next_slot": "secret",
+ "options": [
+  {
+   "key": "A",
+   "label": "Volcano",
+   "color": "#ff6a00"
+  },
+  {
+   "key": "B",
+   "label": "Crashed UFO",
+   "color": "#7dff8a"
+  },
+  {
+   "key": "C",
+   "label": "Gold mine",
+   "color": "#ffd23f"
+  },
+  {
+   "key": "D",
+   "label": "Giant robot",
+   "color": "#c7cde6"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day seven of ten."
+  },
+  {
+   "text": "You voted, and the whole town turns into...",
+   "pause": 0.7
+  },
+  {
+   "text": "Neon city!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "Looking good. But every town has a secret."
+  },
+  {
+   "text": "So you choose its secret.",
+   "options": true
+  },
+  {
+   "text": "A, Volcano. B, Crashed UFO. C, Gold mine. D, Giant robot.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day eight drops tomorrow."
+  }
+ ]
+}
