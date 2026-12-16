@@ -1,5 +1,5 @@
 {
- "day": 6,
+ "day": 7,
  "voice": "am_michael",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
@@ -52,9 +52,16 @@
     "url": "https://www.youtube.com/watch?v=LFCOERXl-94",
     "via": "buffer"
    }
+  },
+  "7": {
+   "youtube": {
+    "video_id": "muGJiJQIW_w",
+    "url": "https://www.youtube.com/watch?v=muGJiJQIW_w",
+    "via": "buffer"
+   }
   }
  },
- "next_post_date": "2026-12-16",
+ "next_post_date": "2026-12-17",
  "picks": {
   "1": "A",
   "2": "D",
@@ -63,12 +70,5 @@
   "5": "D",
   "6": "C"
  },
- "date_zone": "Australia/Adelaide",
- "pending": {
-  "day": 7,
-  "key": "C",
-  "buffer_asset": "6b22556529b91c464aeae929",
-  "winner_comment": "UgylAzH0A12drOuY2YV4AaABAg",
-  "note": "Buffer and Windsor YouTube caps hit 16 Dec; errored Buffer post 6b225579434bb1a600182f85 must not be published"
- }
+ "date_zone": "Australia/Adelaide"
 }
