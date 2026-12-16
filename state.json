@@ -226,6 +226,9 @@
      "video_id": "Mxh1AgoVyZE",
      "url": "https://www.youtube.com/watch?v=Mxh1AgoVyZE",
      "via": "windsor"
+    },
+    "10": {
+     "video_id": "CtR9YNs0NZ4"
     }
    },
    "enabled": true,
@@ -239,10 +242,7 @@
     "7": "A",
     "8": "B"
    },
-   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day.",
-   "pending": [
-    10
-   ]
+   "note": "Owner turned YouTube back on 2026-12-05 with its own picks (Day 1 winner: Wizard). YouTube now gets its own video each day."
   }
  },
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
