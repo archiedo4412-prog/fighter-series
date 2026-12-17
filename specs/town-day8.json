@@ -1,0 +1,69 @@
+{
+ "day": 8,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza",
+  "rescue": "hero",
+  "fun": "waterpark",
+  "travel": "train",
+  "home": "skyscraper",
+  "theme": "neon",
+  "secret": "ufo"
+ },
+ "reveal": {
+  "slot": "secret",
+  "label": "Crashed UFO"
+ },
+ "next_slot": "landmark",
+ "options": [
+  {
+   "key": "A",
+   "label": "Ferris wheel",
+   "color": "#ff4fa3"
+  },
+  {
+   "key": "B",
+   "label": "Golden statue",
+   "color": "#ffd23f"
+  },
+  {
+   "key": "C",
+   "label": "Clock tower",
+   "color": "#b5553c"
+  },
+  {
+   "key": "D",
+   "label": "Lighthouse",
+   "color": "#e63946"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day eight of ten."
+  },
+  {
+   "text": "You voted, and hiding in the corner of town is...",
+   "pause": 0.7
+  },
+  {
+   "text": "Crashed UFO!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "Nobody saw that coming. Now the town needs something everyone can see from miles away."
+  },
+  {
+   "text": "So you choose its landmark.",
+   "options": true
+  },
+  {
+   "text": "A, Ferris wheel. B, Golden statue. C, Clock tower. D, Lighthouse.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and day nine drops tomorrow."
+  }
+ ]
+}
