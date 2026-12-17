@@ -2,3 +2,4 @@ assets/voice/
 out/
 __pycache__/
 comments-*.json
+dragon/comments-*.json
