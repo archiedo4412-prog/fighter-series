@@ -1,5 +1,5 @@
 {
- "day": 7,
+ "day": 8,
  "voice": "am_michael",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
@@ -9,7 +9,8 @@
   "fun": "waterpark",
   "travel": "train",
   "home": "skyscraper",
-  "theme": "neon"
+  "theme": "neon",
+  "secret": "ufo"
  },
  "posts": {
   "1": {
@@ -59,16 +60,24 @@
     "url": "https://www.youtube.com/watch?v=muGJiJQIW_w",
     "via": "buffer"
    }
+  },
+  "8": {
+   "youtube": {
+    "video_id": "5qRd_qX2d0w",
+    "url": "https://www.youtube.com/watch?v=5qRd_qX2d0w",
+    "via": "windsor"
+   }
   }
  },
- "next_post_date": "2026-12-17",
+ "next_post_date": "2026-12-18",
  "picks": {
   "1": "A",
   "2": "D",
   "3": "B",
   "4": "A",
   "5": "D",
-  "6": "C"
+  "6": "C",
+  "7": "B"
  },
  "date_zone": "Australia/Adelaide"
 }
