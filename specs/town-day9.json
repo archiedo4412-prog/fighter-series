@@ -1,0 +1,70 @@
+{
+ "day": 9,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza",
+  "rescue": "hero",
+  "fun": "waterpark",
+  "travel": "train",
+  "home": "skyscraper",
+  "theme": "neon",
+  "secret": "ufo",
+  "landmark": "statue"
+ },
+ "reveal": {
+  "slot": "landmark",
+  "label": "Golden statue"
+ },
+ "next_slot": "name",
+ "options": [
+  {
+   "key": "A",
+   "label": "Blockville",
+   "color": "#5fd35a"
+  },
+  {
+   "key": "B",
+   "label": "Brickton",
+   "color": "#e63946"
+  },
+  {
+   "key": "C",
+   "label": "Cubetown",
+   "color": "#46e5ff"
+  },
+  {
+   "key": "D",
+   "label": "Pixel Bay",
+   "color": "#ffd23f"
+  }
+ ],
+ "segments": [
+  {
+   "text": "Day nine of ten."
+  },
+  {
+   "text": "You voted, and the town's landmark is...",
+   "pause": 0.7
+  },
+  {
+   "text": "Golden statue!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "The town is almost done. Only one thing left: a name."
+  },
+  {
+   "text": "So you choose its name.",
+   "options": true
+  },
+  {
+   "text": "A, Blockville. B, Brickton. C, Cubetown. D, Pixel Bay.",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins, and on day ten, the town gets its name!"
+  }
+ ]
+}
