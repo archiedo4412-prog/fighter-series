@@ -1,92 +1,89 @@
 {
- "day": 8,
- "voice": "am_michael",
- "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
- "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
- "town": {
-  "shop": "pizza",
-  "rescue": "hero",
-  "fun": "waterpark",
-  "travel": "train",
-  "home": "skyscraper",
-  "theme": "neon",
-  "secret": "ufo",
-  "landmark": "statue"
- },
- "posts": {
-  "1": {
-   "youtube": {
-    "video_id": "AxYa7b61L04",
-    "url": "https://www.youtube.com/watch?v=AxYa7b61L04"
-   }
-  },
-  "2": {
-   "youtube": {
-    "video_id": "bbys65GkYzo",
-    "url": "https://www.youtube.com/watch?v=bbys65GkYzo",
-    "via": "buffer"
-   }
-  },
-  "3": {
-   "youtube": {
-    "video_id": "vfQcj9DZI30",
-    "url": "https://www.youtube.com/watch?v=vfQcj9DZI30",
-    "via": "buffer"
-   }
-  },
-  "4": {
-   "youtube": {
-    "video_id": "hYqqCjdW1qI",
-    "url": "https://www.youtube.com/watch?v=hYqqCjdW1qI",
-    "via": "buffer"
-   }
-  },
-  "5": {
-   "youtube": {
-    "video_id": "ulw-vk3MeT0",
-    "url": "https://www.youtube.com/watch?v=ulw-vk3MeT0",
-    "via": "buffer"
-   }
-  },
-  "6": {
-   "youtube": {
-    "video_id": "LFCOERXl-94",
-    "url": "https://www.youtube.com/watch?v=LFCOERXl-94",
-    "via": "buffer"
-   }
-  },
-  "7": {
-   "youtube": {
-    "video_id": "muGJiJQIW_w",
-    "url": "https://www.youtube.com/watch?v=muGJiJQIW_w",
-    "via": "buffer"
-   }
-  },
-  "8": {
-   "youtube": {
-    "video_id": "5qRd_qX2d0w",
-    "url": "https://www.youtube.com/watch?v=5qRd_qX2d0w",
-    "via": "windsor"
-   }
-  }
- },
- "next_post_date": "2026-12-18",
- "picks": {
-  "1": "A",
-  "2": "D",
-  "3": "B",
-  "4": "A",
-  "5": "D",
-  "6": "C",
-  "7": "B",
-  "8": "B"
- },
- "date_zone": "Australia/Adelaide",
- "pending": {
   "day": 9,
-  "key": "B",
-  "buffer_asset": "6b24f88461bb281b9ae18486",
-  "winner_comment": "Ugy6DVUWDiu215hhtcl4AaABAg",
-  "note": "Buffer at limit 18 Dec; errored post 6b24fd96d863b8b41db714df must not be published"
- }
+  "voice": "am_michael",
+  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/videos",
+  "video_base_url_alt": "https://cdn.jsdelivr.net/gh/archiedo4412-prog/fighter-series@main/videos",
+  "town": {
+    "shop": "pizza",
+    "rescue": "hero",
+    "fun": "waterpark",
+    "travel": "train",
+    "home": "skyscraper",
+    "theme": "neon",
+    "secret": "ufo",
+    "landmark": "statue"
+  },
+  "posts": {
+    "1": {
+      "youtube": {
+        "video_id": "AxYa7b61L04",
+        "url": "https://www.youtube.com/watch?v=AxYa7b61L04"
+      }
+    },
+    "2": {
+      "youtube": {
+        "video_id": "bbys65GkYzo",
+        "url": "https://www.youtube.com/watch?v=bbys65GkYzo",
+        "via": "buffer"
+      }
+    },
+    "3": {
+      "youtube": {
+        "video_id": "vfQcj9DZI30",
+        "url": "https://www.youtube.com/watch?v=vfQcj9DZI30",
+        "via": "buffer"
+      }
+    },
+    "4": {
+      "youtube": {
+        "video_id": "hYqqCjdW1qI",
+        "url": "https://www.youtube.com/watch?v=hYqqCjdW1qI",
+        "via": "buffer"
+      }
+    },
+    "5": {
+      "youtube": {
+        "video_id": "ulw-vk3MeT0",
+        "url": "https://www.youtube.com/watch?v=ulw-vk3MeT0",
+        "via": "buffer"
+      }
+    },
+    "6": {
+      "youtube": {
+        "video_id": "LFCOERXl-94",
+        "url": "https://www.youtube.com/watch?v=LFCOERXl-94",
+        "via": "buffer"
+      }
+    },
+    "7": {
+      "youtube": {
+        "video_id": "muGJiJQIW_w",
+        "url": "https://www.youtube.com/watch?v=muGJiJQIW_w",
+        "via": "buffer"
+      }
+    },
+    "8": {
+      "youtube": {
+        "video_id": "5qRd_qX2d0w",
+        "url": "https://www.youtube.com/watch?v=5qRd_qX2d0w",
+        "via": "windsor"
+      }
+    },
+    "9": {
+      "youtube": "Llzg8AAAyiM",
+      "via": "buffer"
+    }
+  },
+  "next_post_date": "2026-12-19",
+  "picks": {
+    "1": "A",
+    "2": "D",
+    "3": "B",
+    "4": "A",
+    "5": "D",
+    "6": "C",
+    "7": "B",
+    "8": "B"
+  },
+  "date_zone": "Australia/Adelaide"
 }
