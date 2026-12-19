@@ -1,0 +1,42 @@
+{
+ "day": 10,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "town": {
+  "shop": "pizza",
+  "rescue": "hero",
+  "fun": "waterpark",
+  "travel": "train",
+  "home": "skyscraper",
+  "theme": "neon",
+  "secret": "ufo",
+  "landmark": "statue",
+  "name": "Pixel Bay"
+ },
+ "reveal": {
+  "slot": "name",
+  "label": "Pixel Bay"
+ },
+ "next_slot": null,
+ "options": [],
+ "segments": [
+  {
+   "text": "Day ten of ten."
+  },
+  {
+   "text": "You voted, and this town is called...",
+   "pause": 0.7
+  },
+  {
+   "text": "Pixel Bay!",
+   "reveal": true,
+   "pause": 0.5
+  },
+  {
+   "text": "Welcome to Pixel Bay. Ten days, ten votes, and you built all of it."
+  },
+  {
+   "text": "Comment what we should build next!"
+  }
+ ]
+}

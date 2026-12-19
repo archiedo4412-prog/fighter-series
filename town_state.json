@@ -11,7 +11,8 @@
     "home": "skyscraper",
     "theme": "neon",
     "secret": "ufo",
-    "landmark": "statue"
+    "landmark": "statue",
+    "name": "Pixel Bay"
   },
   "posts": {
     "1": {
@@ -83,7 +84,15 @@
     "5": "D",
     "6": "C",
     "7": "B",
-    "8": "B"
+    "8": "B",
+    "9": "D"
   },
-  "date_zone": "Australia/Adelaide"
+  "date_zone": "Australia/Adelaide",
+  "pending": {
+    "day": 10,
+    "key": "D",
+    "winner_comment": "Ugy4WN_bH8I5_l9_dz94AaABAg",
+    "caption_file": "specs/town-day10-caption.txt",
+    "note": "Buffer 24h window resets 12:24 UTC Dec 19; Windsor used for ds3 today"
+  }
 }
