@@ -1,0 +1,80 @@
+{
+ "day": 4,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "before": {
+  "element": "shadow",
+  "horns": "crystal"
+ },
+ "after": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal"
+ },
+ "g0": 0.14285714285714285,
+ "g1": 0.2857142857142857,
+ "reveal": {
+  "slot": "wings",
+  "key": "C",
+  "label": "Crystal wings"
+ },
+ "ask": {
+  "slot": "tail",
+  "thing": "tail",
+  "options": [
+   {
+    "key": "A",
+    "label": "Spike club",
+    "value": "club"
+   },
+   {
+    "key": "B",
+    "label": "Blade tail",
+    "value": "blade"
+   },
+   {
+    "key": "C",
+    "label": "Double tail",
+    "value": "double"
+   },
+   {
+    "key": "D",
+    "label": "Glow orb",
+    "value": "orb"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Day four. You voted, and your dragon gets...",
+   "hook": true,
+   "pause": 0.45
+  },
+  {
+   "text": "Crystal wings!",
+   "reveal": true,
+   "pause": 0.35
+  },
+  {
+   "text": "Now it can fly!",
+   "breathe": false,
+   "pause": 0.22
+  },
+  {
+   "text": "Now pick its tail.",
+   "options": true
+  },
+  {
+   "text": "Spike club, Blade tail, Double tail, or Glow orb?",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins!",
+   "cta": true
+  },
+  {
+   "text": "Follow to see it grow!",
+   "follow": true
+  }
+ ]
+}

@@ -173,6 +173,17 @@ def preview(ask, opt, dragon, g, element):
         from art import buddy
         pal = dict(EL[element]); pal["name"] = element
         cv.save(); cv.translate(100, 178); cv.scale(1.05, 1.05); buddy(cv, opt["value"], pal, 0); cv.restore(); return s.makeImageSnapshot()
+    if slot == "tail":
+        from art import tail
+        pal = dict(EL[element]); pal["name"] = element
+        big = skia.Surface.MakeRasterN32Premul(1200, 1200); bc = big.getCanvas(); bc.clear(skia.ColorTRANSPARENT)
+        bc.save(); bc.translate(850, 650); tail(bc, pal, opt["value"], 0, 0); bc.restore()
+        img = big.makeImageSnapshot(); a = img.toarray()[:, :, 3]
+        ys, xs = np.nonzero(a > 20); x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
+        # frame the tip end (left part) so the option is easy to see
+        size = max(x1 - x0, y1 - y0) * .62; cx = x0 + size * .5 - 10; cy = (y0 + y1) / 2 - (y1 - y0) * .12
+        cv.drawImageRect(img, skia.Rect(cx - size / 2, cy - size / 2, cx + size / 2, cy + size / 2), skia.Rect(0, 0, 200, 200), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
+        return s.makeImageSnapshot()
     big = skia.Surface.MakeRasterN32Premul(1400, 1400); bc = big.getCanvas(); bc.clear(skia.ColorTRANSPARENT)
     bc.save(); bc.translate(800, 1150); gg = g if slot != "element" else 0
     an = draw_dragon(bc, d, gg, dict(t=.6)); bc.restore()
