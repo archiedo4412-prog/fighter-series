@@ -1,0 +1,82 @@
+{
+ "day": 5,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "before": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal"
+ },
+ "after": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade"
+ },
+ "g0": 0.2857142857142857,
+ "g1": 0.42857142857142855,
+ "reveal": {
+  "slot": "tail",
+  "key": "B",
+  "label": "Blade tail"
+ },
+ "ask": {
+  "slot": "armor",
+  "thing": "armour",
+  "options": [
+   {
+    "key": "A",
+    "label": "Gold armour",
+    "value": "gold"
+   },
+   {
+    "key": "B",
+    "label": "Diamond spikes",
+    "value": "diamond"
+   },
+   {
+    "key": "C",
+    "label": "Magic runes",
+    "value": "runes"
+   },
+   {
+    "key": "D",
+    "label": "Knight armour",
+    "value": "knight"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Day five. You voted, and your dragon gets...",
+   "hook": true,
+   "pause": 0.45
+  },
+  {
+   "text": "Blade tail!",
+   "reveal": true,
+   "pause": 0.35
+  },
+  {
+   "text": "That tail is dangerous.",
+   "breathe": false,
+   "pause": 0.22
+  },
+  {
+   "text": "Now pick its armour.",
+   "options": true
+  },
+  {
+   "text": "Gold armour, Diamond spikes, Magic runes, or Knight armour?",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins!",
+   "cta": true
+  },
+  {
+   "text": "Follow to see it grow!",
+   "follow": true
+  }
+ ]
+}
