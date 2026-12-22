@@ -1,0 +1,84 @@
+{
+ "day": 6,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "before": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade"
+ },
+ "after": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes"
+ },
+ "g0": 0.42857142857142855,
+ "g1": 0.5714285714285714,
+ "reveal": {
+  "slot": "armor",
+  "key": "C",
+  "label": "Magic runes"
+ },
+ "ask": {
+  "slot": "breath",
+  "thing": "breath attack",
+  "options": [
+   {
+    "key": "A",
+    "label": "Mega flames",
+    "value": "flames"
+   },
+   {
+    "key": "B",
+    "label": "Laser beam",
+    "value": "laser"
+   },
+   {
+    "key": "C",
+    "label": "Bubble blast",
+    "value": "bubbles"
+   },
+   {
+    "key": "D",
+    "label": "Black hole",
+    "value": "blackhole"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Day six. You voted, and your dragon gets...",
+   "hook": true,
+   "pause": 0.45
+  },
+  {
+   "text": "Magic runes!",
+   "reveal": true,
+   "pause": 0.35
+  },
+  {
+   "text": "Now it's armoured up!",
+   "breathe": false,
+   "pause": 0.22
+  },
+  {
+   "text": "Now pick its breath attack.",
+   "options": true
+  },
+  {
+   "text": "Mega flames, Laser beam, Bubble blast, or Black hole?",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins!",
+   "cta": true
+  },
+  {
+   "text": "Follow to see it grow!",
+   "follow": true
+  }
+ ]
+}
