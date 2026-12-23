@@ -1,12 +1,13 @@
 {
- "day": 6,
+ "day": 7,
  "voice": "am_michael",
  "dragon": {
   "element": "shadow",
   "horns": "crystal",
   "wings": "crystal",
   "tail": "blade",
-  "armor": "runes"
+  "armor": "runes",
+  "breath": "blackhole"
  },
  "posts": {
   "1": {
@@ -32,9 +33,13 @@
   "6": {
    "youtube": "oHmUOEyiFeM",
    "instagram": "18169175581500709"
+  },
+  "7": {
+   "youtube": "49b-vLOomoY",
+   "instagram": "18135470725860231"
   }
  },
- "next_post_date": "2026-12-23",
+ "next_post_date": "2026-12-24",
  "date_zone": "Australia/Adelaide",
  "video_base_url": "https://raw.githubusercontent.com/archiedo4412-prog/fighter-series/main/dragon/videos"
 }
