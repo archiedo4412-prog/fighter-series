@@ -1,0 +1,86 @@
+{
+ "day": 7,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "before": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes"
+ },
+ "after": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes",
+  "breath": "blackhole"
+ },
+ "g0": 0.5714285714285714,
+ "g1": 0.7142857142857143,
+ "reveal": {
+  "slot": "breath",
+  "key": "D",
+  "label": "Black hole"
+ },
+ "ask": {
+  "slot": "eyes",
+  "thing": "eyes",
+  "options": [
+   {
+    "key": "A",
+    "label": "Laser red",
+    "value": "red"
+   },
+   {
+    "key": "B",
+    "label": "Rainbow eyes",
+    "value": "rainbow"
+   },
+   {
+    "key": "C",
+    "label": "Three eyes",
+    "value": "three"
+   },
+   {
+    "key": "D",
+    "label": "Starry eyes",
+    "value": "starry"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Day seven. You voted, and your dragon gets...",
+   "hook": true,
+   "pause": 0.45
+  },
+  {
+   "text": "Black hole!",
+   "reveal": true,
+   "pause": 0.35
+  },
+  {
+   "text": "Watch this!",
+   "breathe": true,
+   "pause": 0.6
+  },
+  {
+   "text": "Now pick its eyes.",
+   "options": true
+  },
+  {
+   "text": "Laser red, Rainbow eyes, Three eyes, or Starry eyes?",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins!",
+   "cta": true
+  },
+  {
+   "text": "Follow to see it grow!",
+   "follow": true
+  }
+ ]
+}
