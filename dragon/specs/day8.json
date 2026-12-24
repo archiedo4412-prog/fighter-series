@@ -1,0 +1,88 @@
+{
+ "day": 8,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "before": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes",
+  "breath": "blackhole"
+ },
+ "after": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes",
+  "breath": "blackhole",
+  "eyes": "red"
+ },
+ "g0": 0.7142857142857143,
+ "g1": 0.8571428571428571,
+ "reveal": {
+  "slot": "eyes",
+  "key": "A",
+  "label": "Laser red"
+ },
+ "ask": {
+  "slot": "buddy",
+  "thing": "rider",
+  "options": [
+   {
+    "key": "A",
+    "label": "Tiny knight",
+    "value": "knight"
+   },
+   {
+    "key": "B",
+    "label": "Baby dragon",
+    "value": "baby"
+   },
+   {
+    "key": "C",
+    "label": "Robot pal",
+    "value": "robot"
+   },
+   {
+    "key": "D",
+    "label": "Cat rider",
+    "value": "cat"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Day eight. You voted, and your dragon gets...",
+   "hook": true,
+   "pause": 0.45
+  },
+  {
+   "text": "Laser red!",
+   "reveal": true,
+   "pause": 0.35
+  },
+  {
+   "text": "Those eyes!",
+   "breathe": false,
+   "pause": 0.22
+  },
+  {
+   "text": "Now pick its rider.",
+   "options": true
+  },
+  {
+   "text": "Tiny knight, Baby dragon, Robot pal, or Cat rider?",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins!",
+   "cta": true
+  },
+  {
+   "text": "Follow to see it grow!",
+   "follow": true
+  }
+ ]
+}
