@@ -1,0 +1,90 @@
+{
+ "day": 9,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "before": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes",
+  "breath": "blackhole",
+  "eyes": "red"
+ },
+ "after": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes",
+  "breath": "blackhole",
+  "eyes": "red",
+  "buddy": "cat"
+ },
+ "g0": 0.8571428571428571,
+ "g1": 1.0,
+ "reveal": {
+  "slot": "buddy",
+  "key": "D",
+  "label": "Cat rider"
+ },
+ "ask": {
+  "slot": "name",
+  "thing": "name",
+  "options": [
+   {
+    "key": "A",
+    "label": "Shade",
+    "value": "Shade"
+   },
+   {
+    "key": "B",
+    "label": "Eclipse",
+    "value": "Eclipse"
+   },
+   {
+    "key": "C",
+    "label": "Phantom",
+    "value": "Phantom"
+   },
+   {
+    "key": "D",
+    "label": "Nyx",
+    "value": "Nyx"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Day nine. You voted, and your dragon gets...",
+   "hook": true,
+   "pause": 0.45
+  },
+  {
+   "text": "Cat rider!",
+   "reveal": true,
+   "pause": 0.35
+  },
+  {
+   "text": "And now it has a buddy!",
+   "breathe": false,
+   "pause": 0.22
+  },
+  {
+   "text": "Last vote! Pick its name.",
+   "options": true
+  },
+  {
+   "text": "Shade, Eclipse, Phantom, or Nyx?",
+   "optlist": true
+  },
+  {
+   "text": "Comment A, B, C or D. The most liked comment wins!",
+   "cta": true
+  },
+  {
+   "text": "Follow to see it grow!",
+   "follow": true
+  }
+ ]
+}
