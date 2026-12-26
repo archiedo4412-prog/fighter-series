@@ -1,0 +1,54 @@
+{
+ "day": 10,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "before": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes",
+  "breath": "blackhole",
+  "eyes": "red",
+  "buddy": "cat"
+ },
+ "after": {
+  "element": "shadow",
+  "horns": "crystal",
+  "wings": "crystal",
+  "tail": "blade",
+  "armor": "runes",
+  "breath": "blackhole",
+  "eyes": "red",
+  "buddy": "cat",
+  "name": "Eclipse"
+ },
+ "g0": 1.0,
+ "g1": 1.0,
+ "reveal": {
+  "slot": "name",
+  "key": "B",
+  "label": "Eclipse"
+ },
+ "ask": null,
+ "segments": [
+  {
+   "text": "Day ten. You voted, and its name is...",
+   "hook": true,
+   "pause": 0.5
+  },
+  {
+   "text": "Eclipse!",
+   "reveal": true,
+   "pause": 0.35
+  },
+  {
+   "text": "Ten days of your votes. Fully grown.",
+   "breathe": true
+  },
+  {
+   "text": "Thank you for building it with us. What should we build next? Comment below!",
+   "final": true
+  }
+ ]
+}
